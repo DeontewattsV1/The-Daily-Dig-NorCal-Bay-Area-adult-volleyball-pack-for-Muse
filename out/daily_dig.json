@@ -1,55 +1,20 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T19:25:42.926702+00:00",
-  "generated_at_local": "2026-12-17 11:25 AM PT",
+  "generated_at": "2026-12-18T19:20:32.102748+00:00",
+  "generated_at_local": "2026-12-18 11:20 AM PT",
   "counts": {
-   "raw_items": 1392,
-   "kept": 137,
-   "events": 118,
-   "news_and_updates": 19
+   "raw_items": 1350,
+   "kept": 136,
+   "events": 120,
+   "news_and_updates": 16
   },
-  "sources_ok": 164,
-  "sources_failed": 3,
+  "sources_ok": 163,
+  "sources_failed": 4,
   "blocked_cities": {
    "Sunnyvale": {
-    "events": 30,
+    "events": 29,
     "news_and_updates": 6,
     "sample_events": [
-     {
-      "date_local": "Thu Dec 17 2026, 12:00 PM PT",
-      "title": "Co-Ed Doubles Volleyball Thursday 12PM",
-      "source": "Meetup: Sunnyvale / San Jose Volleyball",
-      "link": "https://www.meetup.com/volleyball-group/events/317786016/",
-      "verification_state": "DISCOVERED"
-     },
-     {
-      "date_local": "Thu Dec 17 2026, 02:30 PM PT",
-      "title": "Volleyball All levels 2:30 at Fairwood strip",
-      "source": "Meetup: Sunnyvale / San Jose Volleyball",
-      "link": "https://www.meetup.com/volleyball-group/events/317816411/",
-      "verification_state": "DISCOVERED"
-     },
-     {
-      "date_local": "Thu Dec 17 2026, 05:00 PM PT",
-      "title": "Sand Doubles Beach Volleyball Thursdays 5PM-830PM",
-      "source": "Meetup: Sunnyvale / San Jose Volleyball",
-      "link": "https://www.meetup.com/volleyball-group/events/316957669/",
-      "verification_state": "DISCOVERED"
-     },
-     {
-      "date_local": "Thu Dec 17 2026, 09:30 PM PT",
-      "title": "MVVC Late Night Thursday Reversed Coed",
-      "source": "Bay Area Open Gyms",
-      "link": "https://reclub.co/m/DMGIAP",
-      "verification_state": "DISCOVERED"
-     },
-     {
-      "date_local": "Thu Dec 17 2026, 09:45 PM PT",
-      "title": "MVVC Thursday Late Night Reversed Coed",
-      "source": "Mountain View Volleyball Club",
-      "link": "https://reclub.co/m/D9165F",
-      "verification_state": "DISCOVERED"
-     },
      {
       "date_local": "Fri Dec 18 2026, 12:30 PM PT",
       "title": "Lunch Time Volleyball",
@@ -69,6 +34,41 @@
       "title": "2️⃣9️⃣0️⃣th Doubles Volleyball Potluck 4PM-10PM",
       "source": "Meetup: Sunnyvale / San Jose Volleyball",
       "link": "https://www.meetup.com/volleyball-group/events/317817491/",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Fri Dec 18 2026, 09:30 PM PT",
+      "title": "MVVC - Men’s Open Gym info",
+      "source": "Bay Area Open Gyms",
+      "link": "https://reclub.co/m/F782WO",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Fri Dec 18 2026, 09:45 PM PT",
+      "title": "MVVC Friday Men/Coed Open Gym",
+      "source": "Mountain View Volleyball Club",
+      "link": "https://reclub.co/m/EPYO9S",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Sat Dec 19 2026, 10:00 AM PT",
+      "title": "San Jose/Peninsula Volleyball Meetup Group",
+      "source": "Bay Area Grass Meetups",
+      "link": "https://reclub.co/m/AE5MRY",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Sat Dec 19 2026, 11:00 AM PT",
+      "title": "The Grand VB Saturday Event - Fairwood",
+      "source": "Meetup: Sunnyvale / San Jose Volleyball",
+      "link": "https://www.meetup.com/volleyball-group/events/317868633/",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Sat Dec 19 2026, 01:00 PM PT",
+      "title": "Co-Ed Doubles Volleyball Saturday 1PM",
+      "source": "Meetup: Sunnyvale / San Jose Volleyball",
+      "link": "https://www.meetup.com/volleyball-group/events/317786020/",
       "verification_state": "DISCOVERED"
      }
     ],
@@ -103,23 +103,9 @@
     "sources_failed": 0
    },
    "Mountain View": {
-    "events": 14,
+    "events": 13,
     "news_and_updates": 0,
     "sample_events": [
-     {
-      "date_local": "Thu Dec 17 2026, 09:30 PM PT",
-      "title": "MVVC Late Night Thursday Reversed Coed",
-      "source": "Bay Area Open Gyms",
-      "link": "https://reclub.co/m/DMGIAP",
-      "verification_state": "DISCOVERED"
-     },
-     {
-      "date_local": "Thu Dec 17 2026, 09:45 PM PT",
-      "title": "MVVC Thursday Late Night Reversed Coed",
-      "source": "Mountain View Volleyball Club",
-      "link": "https://reclub.co/m/D9165F",
-      "verification_state": "DISCOVERED"
-     },
      {
       "date_local": "Fri Dec 18 2026, 05:00 PM PT",
       "title": "Sand doubles @ alza",
@@ -161,6 +147,20 @@
       "source": "Mountain View Volleyball Club",
       "link": "https://reclub.co/m/UR0X3D",
       "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Sun Dec 20 2026, 11:00 AM PT",
+      "title": "SVVC: Weekly Volleyball Clinic (Beg/Int) : Mountain View",
+      "source": "SVVC: Bay Area Volleyball Classes and Clinics",
+      "link": "https://reclub.co/m/8QILCI",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Sun Dec 20 2026, 08:30 PM PT",
+      "title": "MVVC Sunday Reverse Coed",
+      "source": "Mountain View Volleyball Club",
+      "link": "https://reclub.co/m/CKDXJA",
+      "verification_state": "DISCOVERED"
      }
     ],
     "sample_news": [],
@@ -177,28 +177,22 @@
    },
    "Redwood City": {
     "events": 1,
-    "news_and_updates": 1,
+    "news_and_updates": 0,
     "sample_events": [
      {
-      "date_local": "Fri Dec 18 2026, 04:00 PM PT",
+      "date_local": "Fri Dec 18 2026, 03:00 PM PT",
       "title": "Intermediate/Advanced Adults Volleyball",
       "source": "Meetup: Redwood Shores/City Grass Volleyball Meetup Group",
       "link": "https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317405386/",
       "verification_state": "DISCOVERED"
      }
     ],
-    "sample_news": [
-     {
-      "title": "Updated: Redwood City – Open Gym (Armory & Red Morton)",
-      "source": "Page watch",
-      "link": "https://www.redwoodcity.org/departments/parks-recreation-and-community-services/sports/open-gym"
-     }
-    ],
-    "sources_ok": 5,
-    "sources_failed": 0
+    "sample_news": [],
+    "sources_ok": 4,
+    "sources_failed": 1
    },
    "Walnut Creek": {
-    "events": 1,
+    "events": 2,
     "news_and_updates": 0,
     "sample_events": [
      {
@@ -206,6 +200,13 @@
       "title": "Walnut Creek CO ED Volleyball High Intermediate level",
       "source": "SF Pickup Volleyball",
       "link": "https://www.heylo.com/event/4d590289-0afb-4a3b-a40d-fc2b676277ed",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Tue Dec 29 2026, 07:50 PM PT",
+      "title": "Walnut Creek CO ED Volleyball High Intermediate level",
+      "source": "SF Pickup Volleyball",
+      "link": "https://www.heylo.com/event/b12bd894-86c7-45c9-a4c2-22c11cbbf226",
       "verification_state": "DISCOVERED"
      }
     ],
@@ -218,17 +219,17 @@
     "news_and_updates": 0,
     "sample_events": [
      {
-      "date_local": "Thu Dec 17 2026, 05:00 PM PT",
-      "title": "Thursday Night Volleyball",
-      "source": "Meetup: Folsom Intermediate Sand Volleyball",
-      "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317613029/",
-      "verification_state": "DISCOVERED"
-     },
-     {
       "date_local": "Mon Dec 21 2026, 05:00 PM PT",
       "title": "Monday night Intermediate Quads & 3's",
       "source": "Meetup: Folsom Intermediate Sand Volleyball",
       "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317665827/",
+      "verification_state": "DISCOVERED"
+     },
+     {
+      "date_local": "Thu Dec 24 2026, 05:00 PM PT",
+      "title": "Thursday Night Volleyball",
+      "source": "Meetup: Folsom Intermediate Sand Volleyball",
+      "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317709426/",
       "verification_state": "DISCOVERED"
      }
     ],
@@ -274,8 +275,8 @@
    "source": "Meetup: Fremont VolleyBall",
    "kind": "meetup_search",
    "title": "Sand Game",
-   "link": "https://www.meetup.com/fremontvolleyball/events/317607536/",
-   "date": "2026-12-17T16:45:00+00:00",
+   "link": "https://www.meetup.com/fremontvolleyball/events/317619147/",
+   "date": "2026-12-18T16:45:00+00:00",
    "is_event": true,
    "summary": "Fremont VolleyBall.",
    "platform": "Meetup",
@@ -289,295 +290,8 @@
    ],
    "recency": 2.02,
    "score": 7.82,
-   "date_local": "Thu Dec 17 2026, 08:45 AM PT",
+   "date_local": "Fri Dec 18 2026, 08:45 AM PT",
    "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "Meetup: Sunnyvale / San Jose Volleyball",
-   "kind": "meetup_search",
-   "title": "Co-Ed Doubles Volleyball Thursday 12PM",
-   "link": "https://www.meetup.com/volleyball-group/events/317786016/",
-   "date": "2026-12-17T20:00:00+00:00",
-   "is_event": true,
-   "summary": "Sunnyvale / San Jose Volleyball.",
-   "platform": "Meetup",
-   "club": "Sunnyvale / San Jose Volleyball",
-   "relevance": 6.6,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:san jose,sunnyvale",
-    "community source"
-   ],
-   "recency": 2.0,
-   "score": 8.6,
-   "date_local": "Thu Dec 17 2026, 12:00 PM PT",
-   "verification_state": "DISCOVERED",
-   "cities": [
-    "Sunnyvale"
-   ]
-  },
-  {
-   "source": "Meetup: Santa Clara  Lunch Time VolleyBall (SC LTVB)",
-   "kind": "meetup_search",
-   "title": "Throwback Thu SC LTVB",
-   "link": "https://www.meetup.com/santaclaralunchtimevolleyball/events/317609887/",
-   "date": "2026-12-17T20:15:00+00:00",
-   "is_event": true,
-   "summary": "Santa Clara Lunch Time VolleyBall (SC LTVB).",
-   "platform": "Meetup",
-   "club": "Santa Clara  Lunch Time VolleyBall (SC LTVB)",
-   "relevance": 4.3,
-   "why": [
-    "volleyball",
-    "place:santa clara",
-    "community source"
-   ],
-   "recency": 2.0,
-   "score": 6.3,
-   "date_local": "Thu Dec 17 2026, 12:15 PM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "Meetup: Sunnyvale / San Jose Volleyball",
-   "kind": "meetup_search",
-   "title": "Volleyball All levels 2:30 at Fairwood strip",
-   "link": "https://www.meetup.com/volleyball-group/events/317816411/",
-   "date": "2026-12-17T22:30:00+00:00",
-   "is_event": true,
-   "summary": "Sunnyvale / San Jose Volleyball.",
-   "platform": "Meetup",
-   "club": "Sunnyvale / San Jose Volleyball",
-   "relevance": 5.1,
-   "why": [
-    "volleyball",
-    "place:san jose,sunnyvale",
-    "community source"
-   ],
-   "recency": 1.98,
-   "score": 7.08,
-   "date_local": "Thu Dec 17 2026, 02:30 PM PT",
-   "verification_state": "DISCOVERED",
-   "cities": [
-    "Sunnyvale"
-   ]
-  },
-  {
-   "source": "Meetup: Sunnyvale / San Jose Volleyball",
-   "kind": "meetup_search",
-   "title": "Sand Doubles Beach Volleyball Thursdays 5PM-830PM",
-   "link": "https://www.meetup.com/volleyball-group/events/316957669/",
-   "date": "2026-12-18T01:00:00+00:00",
-   "is_event": true,
-   "summary": "Sunnyvale / San Jose Volleyball.",
-   "platform": "Meetup",
-   "club": "Sunnyvale / San Jose Volleyball",
-   "relevance": 6.6,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:san jose,sunnyvale",
-    "community source"
-   ],
-   "recency": 1.97,
-   "score": 8.57,
-   "date_local": "Thu Dec 17 2026, 05:00 PM PT",
-   "verification_state": "DISCOVERED",
-   "cities": [
-    "Sunnyvale"
-   ]
-  },
-  {
-   "source": "Meetup: Folsom Intermediate Sand Volleyball",
-   "kind": "meetup_search",
-   "title": "Thursday Night Volleyball",
-   "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317613029/",
-   "date": "2026-12-18T01:00:00+00:00",
-   "is_event": true,
-   "summary": "Folsom Intermediate Sand Volleyball.",
-   "platform": "Meetup",
-   "club": "Folsom Intermediate Sand Volleyball",
-   "relevance": 5.8,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:folsom",
-    "community source"
-   ],
-   "recency": 1.97,
-   "score": 7.77,
-   "date_local": "Thu Dec 17 2026, 05:00 PM PT",
-   "verification_state": "DISCOVERED",
-   "cities": [
-    "Folsom"
-   ]
-  },
-  {
-   "source": "BSH East Bay Volleyball 🏐",
-   "kind": "reclub",
-   "title": "MEN’S NET (B/BB) open gym",
-   "link": "https://reclub.co/m/W1JOOL",
-   "date": "2026-12-18T03:00:00+00:00",
-   "is_event": true,
-   "summary": "BSH East Bay Volleyball 🏐 on Reclub. Thu, Dec 17 @ 7:00 PM. Urban Promise Academy · 3031 East 18th St, Oakland, Ca, United States · Per Player $15.00 · Every Thursday · 7:00 PM",
-   "club": "BSH East Bay Volleyball 🏐",
-   "platform": "Reclub",
-   "venue": "Urban Promise Academy",
-   "address": "3031 East 18th St, Oakland, Ca, United States",
-   "price": "Per Player $15.00",
-   "recurrence": "Every Thursday · 7:00 PM",
-   "labels": [],
-   "relevance": 7.6,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:oakland,east bay",
-    "actionable",
-    "community source"
-   ],
-   "recency": 1.95,
-   "score": 9.55,
-   "date_local": "Thu Dec 17 2026, 07:00 PM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "SF Pickup Volleyball",
-   "kind": "heylo",
-   "title": "Outdoor Volleyball @ Willie \"Woo Woo\" Wong Playground",
-   "link": "https://www.heylo.com/event/8d2dd508-bef0-458f-b3c4-dd9f018a5cad",
-   "date": "2026-12-18T04:00:00+00:00",
-   "is_event": true,
-   "summary": "SF Pickup Volleyball on Heylo. RSVPs: 0",
-   "platform": "Heylo",
-   "relevance": 6.8,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:sf ",
-    "actionable",
-    "community source"
-   ],
-   "recency": 1.95,
-   "score": 8.75,
-   "date_local": "Thu Dec 17 2026, 08:00 PM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "San Joaquin County Open Volleyball Gyms",
-   "kind": "reclub",
-   "title": "In-Shape (Tracy) Volleyball Meet-Up",
-   "link": "https://reclub.co/m/ZTREQV",
-   "date": "2026-12-18T04:00:00+00:00",
-   "is_event": true,
-   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Thu, Dec 17 @ 8:00 PM. 101 S Tracy Blvd · 101 South Tracy Boulevard, Tracy, CA, United States · Every Thursday · 8:00 PM",
-   "club": "San Joaquin County Open Volleyball Gyms",
-   "platform": "Reclub",
-   "venue": "101 S Tracy Blvd",
-   "address": "101 South Tracy Boulevard, Tracy, CA, United States",
-   "recurrence": "Every Thursday · 8:00 PM",
-   "labels": [],
-   "relevance": 4.3,
-   "why": [
-    "volleyball",
-    "place:tracy",
-    "community source"
-   ],
-   "recency": 1.95,
-   "score": 6.25,
-   "date_local": "Thu Dec 17 2026, 08:00 PM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "San Joaquin County Open Volleyball Gyms",
-   "kind": "reclub",
-   "title": "Courtside Manteca Open Volleyball Gym",
-   "link": "https://reclub.co/m/8BSVLA",
-   "date": "2026-12-18T04:30:00+00:00",
-   "is_event": true,
-   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Thu, Dec 17 @ 8:30 PM. Courtside Sports Manteca · 450 Commerce Court, Manteca, CA, United States · Per Player $10.00 · Every Thursday · 8:30 PM",
-   "club": "San Joaquin County Open Volleyball Gyms",
-   "platform": "Reclub",
-   "venue": "Courtside Sports Manteca",
-   "address": "450 Commerce Court, Manteca, CA, United States",
-   "price": "Per Player $10.00",
-   "recurrence": "Every Thursday · 8:30 PM",
-   "labels": [
-    "Adult"
-   ],
-   "relevance": 4.3,
-   "why": [
-    "volleyball",
-    "place:manteca",
-    "community source"
-   ],
-   "recency": 1.95,
-   "score": 6.25,
-   "date_local": "Thu Dec 17 2026, 08:30 PM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "Bay Area Open Gyms",
-   "kind": "reclub",
-   "title": "MVVC Late Night Thursday Reversed Coed",
-   "link": "https://reclub.co/m/DMGIAP",
-   "date": "2026-12-18T05:30:00+00:00",
-   "is_event": true,
-   "summary": "Bay Area Open Gyms on Reclub. Thu, Dec 17 @ 9:30 PM. Mountain View Volleyball Club · 477 North Mathilda Avenue, Sunnyvale, Ca, United States · Every Thursday · 9:30 PM",
-   "club": "Bay Area Open Gyms",
-   "platform": "Reclub",
-   "venue": "Mountain View Volleyball Club",
-   "address": "477 North Mathilda Avenue, Sunnyvale, Ca, United States",
-   "recurrence": "Every Thursday · 9:30 PM",
-   "labels": [],
-   "relevance": 8.0,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:bay area,sunnyvale,mountain view",
-    "actionable",
-    "community source"
-   ],
-   "recency": 1.94,
-   "score": 9.94,
-   "date_local": "Thu Dec 17 2026, 09:30 PM PT",
-   "verification_state": "DISCOVERED",
-   "cities": [
-    "Mountain View",
-    "Sunnyvale"
-   ]
-  },
-  {
-   "source": "Mountain View Volleyball Club",
-   "kind": "reclub",
-   "title": "MVVC Thursday Late Night Reversed Coed",
-   "link": "https://reclub.co/m/D9165F",
-   "date": "2026-12-18T05:45:00+00:00",
-   "is_event": true,
-   "summary": "Mountain View Volleyball Club on Reclub. Thu, Dec 17 @ 9:45 PM. Mountain View Volleyball Club · 477 North Mathilda Avenue, Sunnyvale, Ca, United States · Per Player $90.00 · Every Thursday · 9:45 PM",
-   "club": "Mountain View Volleyball Club",
-   "platform": "Reclub",
-   "venue": "Mountain View Volleyball Club",
-   "address": "477 North Mathilda Avenue, Sunnyvale, Ca, United States",
-   "price": "Per Player $90.00",
-   "recurrence": "Every Thursday · 9:45 PM",
-   "labels": [
-    "Coed"
-   ],
-   "relevance": 6.6,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:sunnyvale,mountain view",
-    "community source"
-   ],
-   "recency": 1.94,
-   "score": 8.54,
-   "date_local": "Thu Dec 17 2026, 09:45 PM PT",
-   "verification_state": "DISCOVERED",
-   "cities": [
-    "Mountain View",
-    "Sunnyvale"
-   ]
   },
   {
    "source": "Meetup: SunnyVale Lunch Time VolleyBall (SV LTVB)",
@@ -595,8 +309,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 1.85,
-   "score": 6.15,
+   "recency": 1.99,
+   "score": 6.29,
    "date_local": "Fri Dec 18 2026, 12:30 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -620,8 +334,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.84,
-   "score": 8.44,
+   "recency": 1.98,
+   "score": 8.58,
    "date_local": "Fri Dec 18 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -635,7 +349,7 @@
    "link": "https://www.heylo.com/event/-P918359SrVMdKMACOvN",
    "date": "2026-12-18T22:00:00+00:00",
    "is_event": true,
-   "summary": "San Francisco Beach Volleyball - SFBV on Heylo. RSVPs: 5",
+   "summary": "San Francisco Beach Volleyball - SFBV on Heylo. RSVPs: 7",
    "platform": "Heylo",
    "relevance": 5.8,
    "why": [
@@ -644,10 +358,34 @@
     "place:san francisco",
     "community source"
    ],
-   "recency": 1.84,
-   "score": 7.64,
+   "recency": 1.98,
+   "score": 7.78,
    "date_local": "Fri Dec 18 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "Meetup: Redwood Shores/City Grass Volleyball Meetup Group",
+   "kind": "meetup_search",
+   "title": "Intermediate/Advanced Adults Volleyball",
+   "link": "https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317405386/",
+   "date": "2026-12-18T23:00:00+00:00",
+   "is_event": true,
+   "summary": "Redwood Shores/City Grass Volleyball Meetup Group.",
+   "platform": "Meetup",
+   "club": "Redwood Shores/City Grass Volleyball Meetup Group",
+   "relevance": 5.0,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "community source"
+   ],
+   "recency": 1.98,
+   "score": 6.98,
+   "date_local": "Fri Dec 18 2026, 03:00 PM PT",
+   "verification_state": "DISCOVERED",
+   "cities": [
+    "Redwood City"
+   ]
   },
   {
    "source": "San Francisco Women's Volleyball",
@@ -673,8 +411,8 @@
     "youth?",
     "community source"
    ],
-   "recency": 1.83,
-   "score": 5.93,
+   "recency": 1.98,
+   "score": 6.08,
    "date_local": "Fri Dec 18 2026, 03:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -695,36 +433,12 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.83,
-   "score": 8.43,
+   "recency": 1.97,
+   "score": 8.57,
    "date_local": "Fri Dec 18 2026, 04:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
     "Sunnyvale"
-   ]
-  },
-  {
-   "source": "Meetup: Redwood Shores/City Grass Volleyball Meetup Group",
-   "kind": "meetup_search",
-   "title": "Intermediate/Advanced Adults Volleyball",
-   "link": "https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317405386/",
-   "date": "2026-12-19T00:00:00+00:00",
-   "is_event": true,
-   "summary": "Redwood Shores/City Grass Volleyball Meetup Group.",
-   "platform": "Meetup",
-   "club": "Redwood Shores/City Grass Volleyball Meetup Group",
-   "relevance": 5.0,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "community source"
-   ],
-   "recency": 1.83,
-   "score": 6.83,
-   "date_local": "Fri Dec 18 2026, 04:00 PM PT",
-   "verification_state": "DISCOVERED",
-   "cities": [
-    "Redwood City"
    ]
   },
   {
@@ -747,8 +461,8 @@
     "place:mountain view",
     "community source"
    ],
-   "recency": 1.82,
-   "score": 7.62,
+   "recency": 1.97,
+   "score": 7.77,
    "date_local": "Fri Dec 18 2026, 05:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -779,8 +493,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.82,
-   "score": 8.62,
+   "recency": 1.96,
+   "score": 8.76,
    "date_local": "Fri Dec 18 2026, 05:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -806,8 +520,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.82,
-   "score": 8.62,
+   "recency": 1.96,
+   "score": 8.76,
    "date_local": "Fri Dec 18 2026, 05:45 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -827,8 +541,8 @@
     "place:monterey",
     "community source"
    ],
-   "recency": 1.82,
-   "score": 6.12,
+   "recency": 1.96,
+   "score": 6.26,
    "date_local": "Fri Dec 18 2026, 05:45 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -855,8 +569,8 @@
     "youth?",
     "community source"
    ],
-   "recency": 1.82,
-   "score": 6.12,
+   "recency": 1.96,
+   "score": 6.26,
    "date_local": "Fri Dec 18 2026, 06:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -880,8 +594,8 @@
     "place:manteca",
     "community source"
    ],
-   "recency": 1.81,
-   "score": 6.11,
+   "recency": 1.95,
+   "score": 6.25,
    "date_local": "Fri Dec 18 2026, 08:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -901,8 +615,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.8,
-   "score": 9.8,
+   "recency": 1.94,
+   "score": 9.94,
    "date_local": "Fri Dec 18 2026, 09:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -930,8 +644,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.8,
-   "score": 9.8,
+   "recency": 1.94,
+   "score": 9.94,
    "date_local": "Fri Dec 18 2026, 09:30 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -965,8 +679,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.8,
-   "score": 9.8,
+   "recency": 1.94,
+   "score": 9.94,
    "date_local": "Fri Dec 18 2026, 09:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -995,8 +709,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.8,
-   "score": 9.4,
+   "recency": 1.94,
+   "score": 9.54,
    "date_local": "Fri Dec 18 2026, 09:45 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1020,8 +734,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.79,
-   "score": 9.79,
+   "recency": 1.94,
+   "score": 9.94,
    "date_local": "Fri Dec 18 2026, 10:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1043,8 +757,8 @@
     "youth?",
     "community source"
    ],
-   "recency": 1.74,
-   "score": 5.04,
+   "recency": 1.88,
+   "score": 5.18,
    "date_local": "Sat Dec 19 2026, 07:30 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1066,8 +780,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.73,
-   "score": 8.53,
+   "recency": 1.87,
+   "score": 8.67,
    "date_local": "Sat Dec 19 2026, 09:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1088,8 +802,8 @@
     "place:san francisco,ocean beach",
     "community source"
    ],
-   "recency": 1.73,
-   "score": 8.33,
+   "recency": 1.87,
+   "score": 8.47,
    "date_local": "Sat Dec 19 2026, 09:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1117,8 +831,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.72,
-   "score": 9.32,
+   "recency": 1.87,
+   "score": 9.47,
    "date_local": "Sat Dec 19 2026, 09:45 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1138,8 +852,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.72,
-   "score": 9.32,
+   "recency": 1.87,
+   "score": 9.47,
    "date_local": "Sat Dec 19 2026, 10:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1165,8 +879,8 @@
     "place:bay area,san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.72,
-   "score": 8.72,
+   "recency": 1.87,
+   "score": 8.87,
    "date_local": "Sat Dec 19 2026, 10:00 AM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1191,8 +905,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.72,
-   "score": 8.52,
+   "recency": 1.86,
+   "score": 8.66,
    "date_local": "Sat Dec 19 2026, 11:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1216,8 +930,8 @@
     "place:berkeley,east bay",
     "community source"
    ],
-   "recency": 1.72,
-   "score": 8.32,
+   "recency": 1.86,
+   "score": 8.46,
    "date_local": "Sat Dec 19 2026, 11:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1238,10 +952,34 @@
     "place:san francisco",
     "community source"
    ],
-   "recency": 1.72,
-   "score": 7.52,
+   "recency": 1.86,
+   "score": 7.66,
    "date_local": "Sat Dec 19 2026, 11:00 AM PT",
    "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "Meetup: Sunnyvale / San Jose Volleyball",
+   "kind": "meetup_search",
+   "title": "The Grand VB Saturday Event - Fairwood",
+   "link": "https://www.meetup.com/volleyball-group/events/317868633/",
+   "date": "2026-12-19T19:00:00+00:00",
+   "is_event": true,
+   "summary": "Sunnyvale / San Jose Volleyball.",
+   "platform": "Meetup",
+   "club": "Sunnyvale / San Jose Volleyball",
+   "relevance": 5.1,
+   "why": [
+    "volleyball",
+    "place:san jose,sunnyvale",
+    "community source"
+   ],
+   "recency": 1.86,
+   "score": 6.96,
+   "date_local": "Sat Dec 19 2026, 11:00 AM PT",
+   "verification_state": "DISCOVERED",
+   "cities": [
+    "Sunnyvale"
+   ]
   },
   {
    "source": "HH Volleyball",
@@ -1263,8 +1001,8 @@
     "place:hayward",
     "community source"
    ],
-   "recency": 1.71,
-   "score": 6.01,
+   "recency": 1.85,
+   "score": 6.15,
    "date_local": "Sat Dec 19 2026, 12:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1285,8 +1023,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.7,
-   "score": 8.3,
+   "recency": 1.85,
+   "score": 8.45,
    "date_local": "Sat Dec 19 2026, 01:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1317,8 +1055,8 @@
     "place:sunnyvale,mountain view",
     "community source"
    ],
-   "recency": 1.65,
-   "score": 8.25,
+   "recency": 1.8,
+   "score": 8.4,
    "date_local": "Sat Dec 19 2026, 09:45 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1350,8 +1088,8 @@
     "place:sunnyvale,mountain view",
     "community source"
    ],
-   "recency": 1.65,
-   "score": 8.25,
+   "recency": 1.8,
+   "score": 8.4,
    "date_local": "Sat Dec 19 2026, 09:45 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1383,8 +1121,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.65,
-   "score": 9.25,
+   "recency": 1.79,
+   "score": 9.39,
    "date_local": "Sat Dec 19 2026, 10:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1409,8 +1147,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.58,
-   "score": 8.38,
+   "recency": 1.72,
+   "score": 8.52,
    "date_local": "Sun Dec 20 2026, 10:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1421,7 +1159,7 @@
    "link": "https://www.heylo.com/event/-P7E7Lb-yevU2Rdncrvt",
    "date": "2026-12-20T18:00:00+00:00",
    "is_event": true,
-   "summary": "San Francisco Beach Volleyball - SFBV on Heylo. RSVPs: 103",
+   "summary": "San Francisco Beach Volleyball - SFBV on Heylo. RSVPs: 105",
    "platform": "Heylo",
    "relevance": 5.8,
    "why": [
@@ -1430,8 +1168,8 @@
     "place:san francisco",
     "community source"
    ],
-   "recency": 1.58,
-   "score": 7.38,
+   "recency": 1.72,
+   "score": 7.52,
    "date_local": "Sun Dec 20 2026, 10:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1453,8 +1191,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.57,
-   "score": 9.17,
+   "recency": 1.72,
+   "score": 9.32,
    "date_local": "Sun Dec 20 2026, 11:00 AM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1478,8 +1216,8 @@
     "place:roseville",
     "community source"
    ],
-   "recency": 1.57,
-   "score": 7.37,
+   "recency": 1.72,
+   "score": 7.52,
    "date_local": "Sun Dec 20 2026, 11:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1499,9 +1237,31 @@
     "place:sacramento",
     "community source"
    ],
-   "recency": 1.57,
-   "score": 5.87,
+   "recency": 1.72,
+   "score": 6.02,
    "date_local": "Sun Dec 20 2026, 11:00 AM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "Meetup: Roseville Volleyball Meetup",
+   "kind": "meetup_search",
+   "title": "Advanced grass quads volleyball $ 2 fee",
+   "link": "https://www.meetup.com/rosevillevb/events/317866043/",
+   "date": "2026-12-20T19:30:00+00:00",
+   "is_event": true,
+   "summary": "Roseville Volleyball Meetup.",
+   "platform": "Meetup",
+   "club": "Roseville Volleyball Meetup",
+   "relevance": 5.8,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:roseville",
+    "community source"
+   ],
+   "recency": 1.71,
+   "score": 7.51,
+   "date_local": "Sun Dec 20 2026, 11:30 AM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -1521,8 +1281,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.57,
-   "score": 8.17,
+   "recency": 1.71,
+   "score": 8.31,
    "date_local": "Sun Dec 20 2026, 12:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1544,8 +1304,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 1.57,
-   "score": 7.37,
+   "recency": 1.71,
+   "score": 7.51,
    "date_local": "Sun Dec 20 2026, 12:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1574,8 +1334,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.56,
-   "score": 8.36,
+   "recency": 1.7,
+   "score": 8.5,
    "date_local": "Sun Dec 20 2026, 01:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1596,8 +1356,8 @@
     "place:santa clara",
     "community source"
    ],
-   "recency": 1.56,
-   "score": 7.36,
+   "recency": 1.7,
+   "score": 7.5,
    "date_local": "Sun Dec 20 2026, 01:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1616,8 +1376,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 1.56,
-   "score": 7.36,
+   "recency": 1.7,
+   "score": 7.5,
    "date_local": "Sun Dec 20 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1640,8 +1400,8 @@
     "place:pleasant hill",
     "community source"
    ],
-   "recency": 1.56,
-   "score": 5.86,
+   "recency": 1.7,
+   "score": 6.0,
    "date_local": "Sun Dec 20 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1668,8 +1428,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.55,
-   "score": 9.15,
+   "recency": 1.69,
+   "score": 9.29,
    "date_local": "Sun Dec 20 2026, 03:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1698,8 +1458,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.54,
-   "score": 9.54,
+   "recency": 1.69,
+   "score": 9.69,
    "date_local": "Sun Dec 20 2026, 04:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1727,8 +1487,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.54,
-   "score": 8.34,
+   "recency": 1.68,
+   "score": 8.48,
    "date_local": "Sun Dec 20 2026, 05:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1739,17 +1499,21 @@
    "link": "https://reclub.co/m/NJP2UT",
    "date": "2026-12-21T01:00:00+00:00",
    "is_event": true,
-   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Sun, Dec 20 @ 5:00 PM.",
+   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Sun, Dec 20 @ 5:00 PM. 101 S Tracy Blvd · 101 South Tracy Boulevard, Tracy, CA, United States · Every Sunday · 5:00 PM",
    "club": "San Joaquin County Open Volleyball Gyms",
    "platform": "Reclub",
+   "venue": "101 S Tracy Blvd",
+   "address": "101 South Tracy Boulevard, Tracy, CA, United States",
+   "recurrence": "Every Sunday · 5:00 PM",
+   "labels": [],
    "relevance": 4.3,
    "why": [
     "volleyball",
     "place:tracy",
     "community source"
    ],
-   "recency": 1.54,
-   "score": 5.84,
+   "recency": 1.68,
+   "score": 5.98,
    "date_local": "Sun Dec 20 2026, 05:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1778,8 +1542,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.54,
-   "score": 8.34,
+   "recency": 1.68,
+   "score": 8.48,
    "date_local": "Sun Dec 20 2026, 05:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1801,8 +1565,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.53,
-   "score": 8.33,
+   "recency": 1.67,
+   "score": 8.47,
    "date_local": "Sun Dec 20 2026, 06:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1824,8 +1588,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.53,
-   "score": 8.33,
+   "recency": 1.67,
+   "score": 8.47,
    "date_local": "Sun Dec 20 2026, 06:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1853,14 +1617,36 @@
     "place:sunnyvale,mountain view",
     "community source"
    ],
-   "recency": 1.52,
-   "score": 8.12,
+   "recency": 1.66,
+   "score": 8.26,
    "date_local": "Sun Dec 20 2026, 08:30 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
     "Mountain View",
     "Sunnyvale"
    ]
+  },
+  {
+   "source": "Meetup: Fremont VolleyBall",
+   "kind": "meetup_search",
+   "title": "Sand Game",
+   "link": "https://www.meetup.com/fremontvolleyball/events/317659443/",
+   "date": "2026-12-21T16:45:00+00:00",
+   "is_event": true,
+   "summary": "Fremont VolleyBall.",
+   "platform": "Meetup",
+   "club": "Fremont VolleyBall",
+   "relevance": 5.8,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:fremont",
+    "community source"
+   ],
+   "recency": 1.59,
+   "score": 7.39,
+   "date_local": "Mon Dec 21 2026, 08:45 AM PT",
+   "verification_state": "DISCOVERED"
   },
   {
    "source": "Meetup: Sunnyvale / San Jose Volleyball",
@@ -1879,8 +1665,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.43,
-   "score": 8.03,
+   "recency": 1.57,
+   "score": 8.17,
    "date_local": "Mon Dec 21 2026, 12:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1903,8 +1689,8 @@
     "place:santa clara",
     "community source"
    ],
-   "recency": 1.42,
-   "score": 5.72,
+   "recency": 1.57,
+   "score": 5.87,
    "date_local": "Mon Dec 21 2026, 12:15 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1925,8 +1711,8 @@
     "place:folsom",
     "community source"
    ],
-   "recency": 1.4,
-   "score": 7.2,
+   "recency": 1.54,
+   "score": 7.34,
    "date_local": "Mon Dec 21 2026, 05:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -1951,8 +1737,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.39,
-   "score": 8.99,
+   "recency": 1.53,
+   "score": 9.13,
    "date_local": "Mon Dec 21 2026, 06:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -1974,9 +1760,38 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.39,
-   "score": 8.99,
+   "recency": 1.53,
+   "score": 9.13,
    "date_local": "Mon Dec 21 2026, 06:30 PM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "BSH East Bay Volleyball 🏐",
+   "kind": "reclub",
+   "title": "WOMEN’S (B/BB) open gym @ICS/TCN",
+   "link": "https://reclub.co/m/Q3LUI0",
+   "date": "2026-12-22T02:45:00+00:00",
+   "is_event": true,
+   "summary": "BSH East Bay Volleyball 🏐 on Reclub. Mon, Dec 21 @ 6:45 PM. International Community School · 2825 International Boulevard, Oakland, CA, United States · Per Player $15.00",
+   "club": "BSH East Bay Volleyball 🏐",
+   "platform": "Reclub",
+   "venue": "International Community School",
+   "address": "2825 International Boulevard, Oakland, CA, United States",
+   "price": "Per Player $15.00",
+   "labels": [
+    "Female"
+   ],
+   "relevance": 7.6,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:oakland,east bay",
+    "actionable",
+    "community source"
+   ],
+   "recency": 1.53,
+   "score": 9.13,
+   "date_local": "Mon Dec 21 2026, 06:45 PM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -2004,37 +1819,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.38,
-   "score": 8.98,
-   "date_local": "Mon Dec 21 2026, 06:45 PM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "BSH East Bay Volleyball 🏐",
-   "kind": "reclub",
-   "title": "WOMEN’S (B/BB) open gym @ICS/TCN",
-   "link": "https://reclub.co/m/Q3LUI0",
-   "date": "2026-12-22T02:45:00+00:00",
-   "is_event": true,
-   "summary": "BSH East Bay Volleyball 🏐 on Reclub. Mon, Dec 21 @ 6:45 PM. International Community School · 2825 International Boulevard, Oakland, CA, United States · Per Player $15.00",
-   "club": "BSH East Bay Volleyball 🏐",
-   "platform": "Reclub",
-   "venue": "International Community School",
-   "address": "2825 International Boulevard, Oakland, CA, United States",
-   "price": "Per Player $15.00",
-   "labels": [
-    "Female"
-   ],
-   "relevance": 7.6,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:oakland,east bay",
-    "actionable",
-    "community source"
-   ],
-   "recency": 1.38,
-   "score": 8.98,
+   "recency": 1.53,
+   "score": 9.13,
    "date_local": "Mon Dec 21 2026, 06:45 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2056,8 +1842,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.38,
-   "score": 8.18,
+   "recency": 1.53,
+   "score": 8.33,
    "date_local": "Mon Dec 21 2026, 07:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2078,8 +1864,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.38,
-   "score": 8.18,
+   "recency": 1.52,
+   "score": 8.32,
    "date_local": "Mon Dec 21 2026, 08:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2090,9 +1876,16 @@
    "link": "https://reclub.co/m/QA0VK7",
    "date": "2026-12-22T04:00:00+00:00",
    "is_event": true,
-   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Mon, Dec 21 @ 8:00 PM.",
+   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Mon, Dec 21 @ 8:00 PM. Sport Courts Fitness · 3727 Bradview Drive #100, Sacramento, CA, United States · Per Player $15.00 · Every Monday · 8:00 PM",
    "club": "San Joaquin County Open Volleyball Gyms",
    "platform": "Reclub",
+   "venue": "Sport Courts Fitness",
+   "address": "3727 Bradview Drive #100, Sacramento, CA, United States",
+   "price": "Per Player $15.00",
+   "recurrence": "Every Monday · 8:00 PM",
+   "labels": [
+    "Coed"
+   ],
    "relevance": 6.8,
    "why": [
     "volleyball",
@@ -2101,8 +1894,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.38,
-   "score": 8.18,
+   "recency": 1.52,
+   "score": 8.32,
    "date_local": "Mon Dec 21 2026, 08:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2131,8 +1924,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.37,
-   "score": 8.97,
+   "recency": 1.51,
+   "score": 9.11,
    "date_local": "Mon Dec 21 2026, 09:45 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2156,8 +1949,8 @@
     "place:mountain view",
     "community source"
    ],
-   "recency": 1.36,
-   "score": 5.66,
+   "recency": 1.5,
+   "score": 5.8,
    "date_local": "Mon Dec 21 2026, 11:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2181,34 +1974,13 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.28,
-   "score": 7.88,
+   "recency": 1.42,
+   "score": 8.02,
    "date_local": "Tue Dec 22 2026, 12:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
     "Sunnyvale"
    ]
-  },
-  {
-   "source": "Meetup: Santa Clara  Lunch Time VolleyBall (SC LTVB)",
-   "kind": "meetup_search",
-   "title": "Tue Tunes SC LTVB",
-   "link": "https://www.meetup.com/santaclaralunchtimevolleyball/events/317677746/",
-   "date": "2026-12-22T20:15:00+00:00",
-   "is_event": true,
-   "summary": "Santa Clara Lunch Time VolleyBall (SC LTVB).",
-   "platform": "Meetup",
-   "club": "Santa Clara  Lunch Time VolleyBall (SC LTVB)",
-   "relevance": 4.3,
-   "why": [
-    "volleyball",
-    "place:santa clara",
-    "community source"
-   ],
-   "recency": 1.28,
-   "score": 5.58,
-   "date_local": "Tue Dec 22 2026, 12:15 PM PT",
-   "verification_state": "DISCOVERED"
   },
   {
    "source": "SF Pickup Volleyball",
@@ -2227,8 +1999,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.27,
-   "score": 8.07,
+   "recency": 1.41,
+   "score": 8.21,
    "date_local": "Tue Dec 22 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2249,8 +2021,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.25,
-   "score": 7.85,
+   "recency": 1.39,
+   "score": 7.99,
    "date_local": "Tue Dec 22 2026, 05:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2280,8 +2052,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.25,
-   "score": 8.05,
+   "recency": 1.39,
+   "score": 8.19,
    "date_local": "Tue Dec 22 2026, 06:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2303,8 +2075,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.24,
-   "score": 8.04,
+   "recency": 1.38,
+   "score": 8.18,
    "date_local": "Tue Dec 22 2026, 07:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2325,8 +2097,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.24,
-   "score": 8.84,
+   "recency": 1.38,
+   "score": 8.98,
    "date_local": "Tue Dec 22 2026, 07:50 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2349,8 +2121,8 @@
     "place:tracy",
     "community source"
    ],
-   "recency": 1.23,
-   "score": 5.53,
+   "recency": 1.38,
+   "score": 5.68,
    "date_local": "Tue Dec 22 2026, 08:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2361,22 +2133,30 @@
    "link": "https://reclub.co/m/PQO3VM",
    "date": "2026-12-23T05:45:00+00:00",
    "is_event": true,
-   "summary": "Mountain View Volleyball Club on Reclub. Tue, Dec 22 @ 9:45 PM.",
+   "summary": "Mountain View Volleyball Club on Reclub. Tue, Dec 22 @ 9:45 PM. Mountain View Volleyball Club · 477 North Mathilda Avenue, Sunnyvale, Ca, United States · Per Player $90.00 · Every Tuesday · 9:45 PM",
    "club": "Mountain View Volleyball Club",
    "platform": "Reclub",
-   "relevance": 5.8,
+   "venue": "Mountain View Volleyball Club",
+   "address": "477 North Mathilda Avenue, Sunnyvale, Ca, United States",
+   "price": "Per Player $90.00",
+   "recurrence": "Every Tuesday · 9:45 PM",
+   "labels": [
+    "Coed"
+   ],
+   "relevance": 6.6,
    "why": [
     "volleyball",
     "adult/format cue",
-    "place:mountain view",
+    "place:sunnyvale,mountain view",
     "community source"
    ],
-   "recency": 1.22,
-   "score": 7.02,
+   "recency": 1.37,
+   "score": 7.97,
    "date_local": "Tue Dec 22 2026, 09:45 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
-    "Mountain View"
+    "Mountain View",
+    "Sunnyvale"
    ]
   },
   {
@@ -2396,8 +2176,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 1.14,
-   "score": 7.74,
+   "recency": 1.28,
+   "score": 7.88,
    "date_local": "Wed Dec 23 2026, 12:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2421,8 +2201,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.13,
-   "score": 7.93,
+   "recency": 1.27,
+   "score": 8.07,
    "date_local": "Wed Dec 23 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2442,8 +2222,8 @@
     "place:stockton",
     "community source"
    ],
-   "recency": 1.11,
-   "score": 5.41,
+   "recency": 1.25,
+   "score": 5.55,
    "date_local": "Wed Dec 23 2026, 05:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2471,8 +2251,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.1,
-   "score": 7.9,
+   "recency": 1.25,
+   "score": 8.05,
    "date_local": "Wed Dec 23 2026, 06:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2502,8 +2282,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.1,
-   "score": 8.7,
+   "recency": 1.24,
+   "score": 8.84,
    "date_local": "Wed Dec 23 2026, 06:45 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2529,9 +2309,29 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.1,
-   "score": 8.7,
+   "recency": 1.24,
+   "score": 8.84,
    "date_local": "Wed Dec 23 2026, 06:45 PM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "Good Vibes Volleyball",
+   "kind": "reclub",
+   "title": "Good Vibes @ Burbank",
+   "link": "https://reclub.co/m/64WE58",
+   "date": "2026-12-24T04:00:00+00:00",
+   "is_event": true,
+   "summary": "Good Vibes Volleyball on Reclub. Wed, Dec 23 @ 8:00 PM.",
+   "club": "Good Vibes Volleyball",
+   "platform": "Reclub",
+   "relevance": 3.5,
+   "why": [
+    "volleyball",
+    "community source"
+   ],
+   "recency": 1.23,
+   "score": 4.73,
+   "date_local": "Wed Dec 23 2026, 08:00 PM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -2560,8 +2360,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.09,
-   "score": 9.09,
+   "recency": 1.23,
+   "score": 9.23,
    "date_local": "Wed Dec 23 2026, 08:30 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2583,8 +2383,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.08,
-   "score": 7.88,
+   "recency": 1.22,
+   "score": 8.02,
    "date_local": "Wed Dec 23 2026, 09:45 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2592,26 +2392,195 @@
    ]
   },
   {
-   "source": "SF Pickup Volleyball",
-   "kind": "heylo",
-   "title": "Outdoor Volleyball @ Willie \"Woo Woo\" Wong Playground",
-   "link": "https://www.heylo.com/event/13462b53-2b82-42a1-8f70-0f76f6143103",
-   "date": "2026-12-25T04:00:00+00:00",
+   "source": "Meetup: Sunnyvale / San Jose Volleyball",
+   "kind": "meetup_search",
+   "title": "Co-Ed Doubles Volleyball Thursday 12PM",
+   "link": "https://www.meetup.com/volleyball-group/events/317862934/",
+   "date": "2026-12-24T20:00:00+00:00",
    "is_event": true,
-   "summary": "SF Pickup Volleyball on Heylo. RSVPs: 0",
-   "platform": "Heylo",
-   "relevance": 6.8,
+   "summary": "Sunnyvale / San Jose Volleyball.",
+   "platform": "Meetup",
+   "club": "Sunnyvale / San Jose Volleyball",
+   "relevance": 6.6,
    "why": [
     "volleyball",
     "adult/format cue",
-    "place:sf ",
+    "place:san jose,sunnyvale",
+    "community source"
+   ],
+   "recency": 1.14,
+   "score": 7.74,
+   "date_local": "Thu Dec 24 2026, 12:00 PM PT",
+   "verification_state": "DISCOVERED",
+   "cities": [
+    "Sunnyvale"
+   ]
+  },
+  {
+   "source": "Meetup: Santa Clara  Lunch Time VolleyBall (SC LTVB)",
+   "kind": "meetup_search",
+   "title": "Throwback Thu SC LTVB",
+   "link": "https://www.meetup.com/santaclaralunchtimevolleyball/events/317706803/",
+   "date": "2026-12-24T20:15:00+00:00",
+   "is_event": true,
+   "summary": "Santa Clara Lunch Time VolleyBall (SC LTVB).",
+   "platform": "Meetup",
+   "club": "Santa Clara  Lunch Time VolleyBall (SC LTVB)",
+   "relevance": 4.3,
+   "why": [
+    "volleyball",
+    "place:santa clara",
+    "community source"
+   ],
+   "recency": 1.14,
+   "score": 5.44,
+   "date_local": "Thu Dec 24 2026, 12:15 PM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "Meetup: Sunnyvale / San Jose Volleyball",
+   "kind": "meetup_search",
+   "title": "Sand Doubles Beach Volleyball Thursdays 5PM-830PM",
+   "link": "https://www.meetup.com/volleyball-group/events/316957671/",
+   "date": "2026-12-25T01:00:00+00:00",
+   "is_event": true,
+   "summary": "Sunnyvale / San Jose Volleyball.",
+   "platform": "Meetup",
+   "club": "Sunnyvale / San Jose Volleyball",
+   "relevance": 6.6,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:san jose,sunnyvale",
+    "community source"
+   ],
+   "recency": 1.11,
+   "score": 7.71,
+   "date_local": "Thu Dec 24 2026, 05:00 PM PT",
+   "verification_state": "DISCOVERED",
+   "cities": [
+    "Sunnyvale"
+   ]
+  },
+  {
+   "source": "Meetup: Folsom Intermediate Sand Volleyball",
+   "kind": "meetup_search",
+   "title": "Thursday Night Volleyball",
+   "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317709426/",
+   "date": "2026-12-25T01:00:00+00:00",
+   "is_event": true,
+   "summary": "Folsom Intermediate Sand Volleyball.",
+   "platform": "Meetup",
+   "club": "Folsom Intermediate Sand Volleyball",
+   "relevance": 5.8,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:folsom",
+    "community source"
+   ],
+   "recency": 1.11,
+   "score": 6.91,
+   "date_local": "Thu Dec 24 2026, 05:00 PM PT",
+   "verification_state": "DISCOVERED",
+   "cities": [
+    "Folsom"
+   ]
+  },
+  {
+   "source": "BSH East Bay Volleyball 🏐",
+   "kind": "reclub",
+   "title": "MEN’S NET (B/BB) open gym",
+   "link": "https://reclub.co/m/35KLXC",
+   "date": "2026-12-25T03:00:00+00:00",
+   "is_event": true,
+   "summary": "BSH East Bay Volleyball 🏐 on Reclub. Thu, Dec 24 @ 7:00 PM. Urban Promise Academy · 3031 East 18th St, Oakland, Ca, United States · Per Player $15.00 · Every Thursday · 7:00 PM",
+   "club": "BSH East Bay Volleyball 🏐",
+   "platform": "Reclub",
+   "venue": "Urban Promise Academy",
+   "address": "3031 East 18th St, Oakland, Ca, United States",
+   "price": "Per Player $15.00",
+   "recurrence": "Every Thursday · 7:00 PM",
+   "labels": [],
+   "relevance": 7.6,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:oakland,east bay",
     "actionable",
     "community source"
    ],
-   "recency": 0.95,
-   "score": 7.75,
+   "recency": 1.1,
+   "score": 8.7,
+   "date_local": "Thu Dec 24 2026, 07:00 PM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "San Joaquin County Open Volleyball Gyms",
+   "kind": "reclub",
+   "title": "In-Shape (Tracy) Volleyball Meet-Up",
+   "link": "https://reclub.co/m/YMT0IG",
+   "date": "2026-12-25T04:00:00+00:00",
+   "is_event": true,
+   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Thu, Dec 24 @ 8:00 PM.",
+   "club": "San Joaquin County Open Volleyball Gyms",
+   "platform": "Reclub",
+   "relevance": 4.3,
+   "why": [
+    "volleyball",
+    "place:tracy",
+    "community source"
+   ],
+   "recency": 1.09,
+   "score": 5.39,
    "date_local": "Thu Dec 24 2026, 08:00 PM PT",
    "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "San Joaquin County Open Volleyball Gyms",
+   "kind": "reclub",
+   "title": "Courtside Manteca Open Volleyball Gym",
+   "link": "https://reclub.co/m/5F798T",
+   "date": "2026-12-25T04:30:00+00:00",
+   "is_event": true,
+   "summary": "San Joaquin County Open Volleyball Gyms on Reclub. Thu, Dec 24 @ 8:30 PM.",
+   "club": "San Joaquin County Open Volleyball Gyms",
+   "platform": "Reclub",
+   "relevance": 4.3,
+   "why": [
+    "volleyball",
+    "place:manteca",
+    "community source"
+   ],
+   "recency": 1.09,
+   "score": 5.39,
+   "date_local": "Thu Dec 24 2026, 08:30 PM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "Mountain View Volleyball Club",
+   "kind": "reclub",
+   "title": "MVVC Thursday Late Night Reversed Coed",
+   "link": "https://reclub.co/m/7OZ8NA",
+   "date": "2026-12-25T05:45:00+00:00",
+   "is_event": true,
+   "summary": "Mountain View Volleyball Club on Reclub. Thu, Dec 24 @ 9:45 PM.",
+   "club": "Mountain View Volleyball Club",
+   "platform": "Reclub",
+   "relevance": 5.8,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:mountain view",
+    "community source"
+   ],
+   "recency": 1.08,
+   "score": 6.88,
+   "date_local": "Thu Dec 24 2026, 09:45 PM PT",
+   "verification_state": "DISCOVERED",
+   "cities": [
+    "Mountain View"
+   ]
   },
   {
    "source": "Meetup ICS: Adult Volleyball Program (Sacramento)",
@@ -2629,8 +2598,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.8,
-   "score": 8.8,
+   "recency": 0.94,
+   "score": 8.94,
    "date_local": "Fri Dec 25 2026, 09:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2650,8 +2619,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.79,
-   "score": 8.79,
+   "recency": 0.94,
+   "score": 8.94,
    "date_local": "Fri Dec 25 2026, 10:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2673,8 +2642,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.72,
-   "score": 7.52,
+   "recency": 0.86,
+   "score": 7.66,
    "date_local": "Sat Dec 26 2026, 11:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2695,8 +2664,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 0.7,
-   "score": 7.3,
+   "recency": 0.85,
+   "score": 7.45,
    "date_local": "Sat Dec 26 2026, 01:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2720,8 +2689,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.58,
-   "score": 7.38,
+   "recency": 0.72,
+   "score": 7.52,
    "date_local": "Sun Dec 27 2026, 10:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2741,8 +2710,8 @@
     "place:san francisco",
     "community source"
    ],
-   "recency": 0.58,
-   "score": 6.38,
+   "recency": 0.72,
+   "score": 6.52,
    "date_local": "Sun Dec 27 2026, 10:00 AM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2763,8 +2732,8 @@
     "place:san jose,sunnyvale",
     "community source"
    ],
-   "recency": 0.57,
-   "score": 7.17,
+   "recency": 0.71,
+   "score": 7.31,
    "date_local": "Sun Dec 27 2026, 12:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2786,8 +2755,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 0.57,
-   "score": 6.37,
+   "recency": 0.71,
+   "score": 6.51,
    "date_local": "Sun Dec 27 2026, 12:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2809,8 +2778,8 @@
     "volleyball",
     "community source"
    ],
-   "recency": 0.56,
-   "score": 4.06,
+   "recency": 0.7,
+   "score": 4.2,
    "date_local": "Sun Dec 27 2026, 01:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2829,8 +2798,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 0.56,
-   "score": 6.36,
+   "recency": 0.7,
+   "score": 6.5,
    "date_local": "Sun Dec 27 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -2855,8 +2824,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.53,
-   "score": 7.33,
+   "recency": 0.67,
+   "score": 7.47,
    "date_local": "Sun Dec 27 2026, 06:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2884,8 +2853,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.38,
-   "score": 7.98,
+   "recency": 0.53,
+   "score": 8.13,
    "date_local": "Mon Dec 28 2026, 06:45 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2906,8 +2875,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.38,
-   "score": 7.18,
+   "recency": 0.52,
+   "score": 7.32,
    "date_local": "Mon Dec 28 2026, 08:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2928,8 +2897,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.3,
-   "score": 7.1,
+   "recency": 0.41,
+   "score": 7.21,
    "date_local": "Tue Dec 29 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -2940,26 +2909,66 @@
    "link": "https://reclub.co/m/T9SCJ3",
    "date": "2026-12-30T02:30:00+00:00",
    "is_event": true,
-   "summary": "Dynasty Volleyball on Reclub. Tue, Dec 29 @ 6:30 PM. Elite Sports Centers · 1416 San Mateo Avenue, South San Francisco, Ca, United States · Per Player $18.00",
+   "summary": "Dynasty Volleyball on Reclub. Tue, Dec 29 @ 6:30 PM.",
    "club": "Dynasty Volleyball",
    "platform": "Reclub",
-   "venue": "Elite Sports Centers",
-   "address": "1416 San Mateo Avenue, South San Francisco, Ca, United States",
-   "price": "Per Player $18.00",
-   "labels": [
-    "Adult"
-   ],
-   "relevance": 8.0,
+   "relevance": 6.0,
    "why": [
     "volleyball",
     "adult/format cue",
-    "place:san francisco,san mateo,south san francisco",
+    "actionable",
+    "community source"
+   ],
+   "recency": 0.39,
+   "score": 6.39,
+   "date_local": "Tue Dec 29 2026, 06:30 PM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "SF Pickup Volleyball",
+   "kind": "heylo",
+   "title": "Walnut Creek CO ED Volleyball High Intermediate level",
+   "link": "https://www.heylo.com/event/b12bd894-86c7-45c9-a4c2-22c11cbbf226",
+   "date": "2026-12-30T03:50:00+00:00",
+   "is_event": true,
+   "summary": "SF Pickup Volleyball on Heylo. RSVPs: 0",
+   "platform": "Heylo",
+   "relevance": 7.6,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:sf ,walnut creek",
+    "actionable",
+    "community source"
+   ],
+   "recency": 0.38,
+   "score": 7.98,
+   "date_local": "Tue Dec 29 2026, 07:50 PM PT",
+   "verification_state": "DISCOVERED",
+   "cities": [
+    "Walnut Creek"
+   ]
+  },
+  {
+   "source": "SF Pickup Volleyball",
+   "kind": "heylo",
+   "title": "Wednesdays in the Park",
+   "link": "https://www.heylo.com/event/8ce2121c-9c15-4ec3-b43f-80cf987c5fb8",
+   "date": "2026-12-30T22:00:00+00:00",
+   "is_event": true,
+   "summary": "SF Pickup Volleyball on Heylo. RSVPs: 0",
+   "platform": "Heylo",
+   "relevance": 6.8,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:sf ",
     "actionable",
     "community source"
    ],
    "recency": 0.3,
-   "score": 8.3,
-   "date_local": "Tue Dec 29 2026, 06:30 PM PT",
+   "score": 7.1,
+   "date_local": "Wed Dec 30 2026, 02:00 PM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -3030,6 +3039,27 @@
    "recency": 0.3,
    "score": 3.8,
    "date_local": "Sat Jan 02 2027, 01:00 PM PT",
+   "verification_state": "DISCOVERED"
+  },
+  {
+   "source": "San Francisco Beach Volleyball - SFBV",
+   "kind": "heylo",
+   "title": "SFBV Sunday Classes",
+   "link": "https://www.heylo.com/event/-P95egwklLxp8QZ-9eBz",
+   "date": "2027-01-03T18:00:00+00:00",
+   "is_event": true,
+   "summary": "San Francisco Beach Volleyball - SFBV on Heylo. RSVPs: 0",
+   "platform": "Heylo",
+   "relevance": 5.8,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:san francisco",
+    "community source"
+   ],
+   "recency": 0.3,
+   "score": 6.1,
+   "date_local": "Sun Jan 03 2027, 10:00 AM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -3236,9 +3266,9 @@
    "kind": "watch",
    "title": "Updated: Santa Cruz Main Beach volleyball courts (pickup)",
    "link": "https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Parks-Beaches-Open-Spaces/City-Beaches",
-   "date": "2026-12-17T19:25:42.926702+00:00",
+   "date": "2026-12-18T19:20:32.102748+00:00",
    "is_event": false,
-   "summary": "Volleyball-related text on this official page changed since the last run. Re-verify days/times/prices before posting. (via r.jina.ai mirror) New text: ity-Beaches Markdown Content: ![Image 1](https://www.santacruzca.gov/files/assets/city/v/1/pr/images/beaches/welcome.jpg) Santa Cruz City beaches are the heart of Santa Cruz coastline. Whether taking a scenic walk along the shore, enjoying a game of volleyball, exploring the [Santa Cruz Wharf](https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Santa-Cruz-Wharf), or getting yo",
+   "summary": "Volleyball-related text on this official page changed since the last run. Re-verify days/times/prices before posting. (via r.jina.ai mirror) New text: ks-Recreation) # City Beaches ![Image 5](https://www.santacruzca.gov/files/assets/city/v/1/pr/images/beaches/welcome.jpg) Santa Cruz City beaches are the heart of Santa Cruz coastline. Whether taking a scenic walk along the shore, enjoying a game of volleyball, exploring the [Santa Cruz Wharf](https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Santa-Cruz-Wharf), or getting yo",
    "record_id": "DD-034",
    "fetch_via": "jina",
    "http_status": 200,
@@ -3255,7 +3285,7 @@
    ],
    "recency": 2.0,
    "score": 9.6,
-   "date_local": "Thu Dec 17 2026, 11:25 AM PT",
+   "date_local": "Fri Dec 18 2026, 11:20 AM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -3274,8 +3304,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 1.9,
-   "score": 9.5,
+   "recency": 1.76,
+   "score": 9.36,
    "date_local": "Wed Dec 16 2026, 07:01 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -3284,9 +3314,9 @@
    "kind": "watch",
    "title": "Updated: Concord – Adult Volleyball (league play)",
    "link": "https://concordrec.myrec.com/info/calendar/mobile.aspx?AreaID=0&FacilityID=14697",
-   "date": "2026-12-17T19:25:42.926702+00:00",
+   "date": "2026-12-18T19:20:32.102748+00:00",
    "is_event": false,
-   "summary": "Volleyball-related text on this official page changed since the last run. Re-verify days/times/prices before posting. New text: y AM) 11:45 AM - 12:45 PM Sprinkle and Create 1:00 PM - 3:00 PM Pickleball - Pickleball Fall (Th) 3:00 PM - 4:30 PM Open Gym 4:30 PM - 5:45 PM CCYB 6:00 PM - 8:00 PM Adult Men's Basketball - Men's Basketball (Th) 6:00pm Fall 8:00 PM - 10:00 PM Adult Volleyball - Adult Volleyball (Th) 8:00pm Fall Friday December 18, 2026 8:00 AM - 11:30 AM Reformer 9:30 AM - 11:30 AM Dan Frost Pickleball Rental 12:",
+   "summary": "Volleyball-related text on this official page changed since the last run. Re-verify days/times/prices before posting. New text: 9:30 AM - 11:30 AM Dan Frost Pickleball Rental 12:00 PM - 1:00 PM Adult Men's Basketball - Men's Basketball (F) 12:00pm Fall 1:00 PM - 3:00 PM Pickleball - Pickleball Fall (F) 5:00 PM - 7:30 PM Camp Three Rivers - Staff Party 7:00 PM - 9:00 PM Adult Volleyball - Adult Volleyball (F) 7:00pm Fall Saturday December 19, 2026 11:00 AM - 1:00 PM Pickleball Reservation - Court 1 11:00 AM - 1:00 PM Pickle",
    "record_id": "DD-023",
    "fetch_via": "direct",
    "http_status": 200,
@@ -3300,34 +3330,7 @@
    ],
    "recency": 2.0,
    "score": 8.8,
-   "date_local": "Thu Dec 17 2026, 11:25 AM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "Page watch",
-   "kind": "watch",
-   "title": "Updated: Redwood City – Open Gym (Armory & Red Morton)",
-   "link": "https://www.redwoodcity.org/departments/parks-recreation-and-community-services/sports/open-gym",
-   "date": "2026-12-17T19:25:42.926702+00:00",
-   "is_event": false,
-   "summary": "Volleyball-related text on this official page changed since the last run. Re-verify days/times/prices before posting. (via r.jina.ai mirror) New text: reation-and-community-services/sports/adult-leagues)[+](javascript:void(0) \"Expand/Collapse subpages under Adult Leagues\") * [Softball](https://www.redwoodcity.org/departments/parks-recreation-and-community-services/sports/adult-leagues/softball) * [Volleyball](https://www.redwoodcity.org/departments/parks-recreation-and-community-services/sports/adult-leagues/volleyball) * [Aquatics](https://www.",
-   "record_id": "DD-017",
-   "fetch_via": "jina",
-   "http_status": 200,
-   "cities": [
-    "Redwood City"
-   ],
-   "relevance": 6.8,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:redwood city",
-    "actionable",
-    "community source"
-   ],
-   "recency": 2.0,
-   "score": 8.8,
-   "date_local": "Thu Dec 17 2026, 11:25 AM PT",
+   "date_local": "Fri Dec 18 2026, 11:20 AM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -3346,8 +3349,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.35,
-   "score": 8.35,
+   "recency": 0.21,
+   "score": 8.21,
    "date_local": "Sat Dec 05 2026, 10:24 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -3367,8 +3370,8 @@
     "actionable",
     "community source"
    ],
-   "recency": 0.34,
-   "score": 8.34,
+   "recency": 0.2,
+   "score": 8.2,
    "date_local": "Sat Dec 05 2026, 09:13 PM PT",
    "verification_state": "DISCOVERED"
   },
@@ -3415,31 +3418,6 @@
    "verification_state": "DISCOVERED"
   },
   {
-   "source": "Page watch",
-   "kind": "watch",
-   "title": "Updated: Stanford sand volleyball courts – postdoc pickup",
-   "link": "https://surpas.stanford.edu/postdoc-committees/sports/",
-   "date": "2026-12-17T19:25:42.926702+00:00",
-   "is_event": false,
-   "summary": "Volleyball-related text on this official page changed since the last run. Re-verify days/times/prices before posting. New text: erience needed, all are welcome to learn more, try out the skills, and just have fun pucking the ball around. Here’s more info and a no-commitment signup . First meetup Thursday the 23rd 5:30pm on fields west of Serra & El Camino. New! Postdoc beach Volleyball ! Come join your fellow Stanford postdocs for some friendly pick-up beach Volleyball. Players of all experience levels and their family, fr",
-   "record_id": "DD-036",
-   "fetch_via": "direct",
-   "http_status": 200,
-   "relevance": 5.8,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:stanford",
-    "actionable",
-    "college",
-    "community source"
-   ],
-   "recency": 2.0,
-   "score": 7.8,
-   "date_local": "Thu Dec 17 2026, 11:25 AM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
    "source": "Meetup: Sunnyvale Rec Volleyball",
    "kind": "rss",
    "title": "Recreational volleyball",
@@ -3454,8 +3432,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 1.59,
-   "score": 7.39,
+   "recency": 1.45,
+   "score": 7.25,
    "date_local": "Mon Dec 14 2026, 02:07 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -3477,13 +3455,38 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 1.58,
-   "score": 7.38,
+   "recency": 1.43,
+   "score": 7.23,
    "date_local": "Mon Dec 14 2026, 12:09 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
     "Sunnyvale"
    ]
+  },
+  {
+   "source": "Page watch",
+   "kind": "watch",
+   "title": "Updated: Volo Sports SF – volleyball leagues, drop-ins & pickups",
+   "link": "https://www.volosports.com/san-francisco/volleyball",
+   "date": "2026-12-18T19:20:32.102748+00:00",
+   "is_event": false,
+   "summary": "Volleyball-related text on this official page changed since the last run. Re-verify days/times/prices before posting. New text: Volleyball in San Francisco | Volo Sports SF Volo Kids Volo Pass Club Volo Corporate Find a sport About Sign up San Francisco Adult Volleyball Leagues Play in a league close to you! Volleyball leagues across San Francisco. Join a Volleyball League Volo San Francisco / 🏐 Volleyball Where we play Volleyball in San Francisco Play volleyball in San Francisco across 6 neighborhoods including Lower Paci",
+   "record_id": "DD-098",
+   "fetch_via": "direct",
+   "http_status": 200,
+   "relevance": 5.1,
+   "why": [
+    "volleyball",
+    "adult/format cue",
+    "place:san francisco,sf ",
+    "actionable",
+    "youth?",
+    "community source"
+   ],
+   "recency": 2.0,
+   "score": 7.1,
+   "date_local": "Fri Dec 18 2026, 11:20 AM PT",
+   "verification_state": "DISCOVERED"
   },
   {
    "source": "Meetup: Sunnyvale Rec Volleyball",
@@ -3500,8 +3503,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 0.59,
-   "score": 6.39,
+   "recency": 0.45,
+   "score": 6.25,
    "date_local": "Mon Dec 07 2026, 02:15 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -3523,8 +3526,8 @@
     "place:sunnyvale",
     "community source"
    ],
-   "recency": 0.58,
-   "score": 6.38,
+   "recency": 0.43,
+   "score": 6.23,
    "date_local": "Mon Dec 07 2026, 12:18 PM PT",
    "verification_state": "DISCOVERED",
    "cities": [
@@ -3593,30 +3596,9 @@
     "actionable",
     "college"
    ],
-   "recency": 0.22,
-   "score": 4.52,
+   "recency": 0.08,
+   "score": 4.38,
    "date_local": "Sat Dec 05 2026, 12:00 AM PT",
-   "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "Google News: Cal/Stanford volleyball",
-   "kind": "rss",
-   "title": "Stanford Women’s Volleyball heads to Gainesville for NCAA tournament as five are named All-ACC - On3",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcVZ0ZzBXOTgydlpyc1habFdRR195X2ZpR0hJT0FqaEtPTWVHRFdlemRWaTZ2d3Zvb3hob3NFMktiQlJhWGlEN1dEYVMtTmxsSHR3YjJ6YzE1RnY2c3FLY3lkMkxTeUF0UlpwbFNRdndvTkdwMTRaazFLNXhyeng4Wm5hcC1DakZkaVQ5UzVBVGNHY25UcFRMSmZsSEhVeDlCS2Q5VFQxcTRIX0dNMi1SaVUzSnNpSno0Z2RlZ2VFMFdGM0dOek5QMFUxMjBRNXVvS3V4SjdyU2pydmxOWlFuOTFB?oc=5",
-   "date": "2026-12-04T08:00:00+00:00",
-   "is_event": false,
-   "summary": "Stanford Women’s Volleyball heads to Gainesville for NCAA tournament as five are named All-ACC On3",
-   "relevance": 4.3,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:stanford",
-    "actionable",
-    "college"
-   ],
-   "recency": 0.07,
-   "score": 4.37,
-   "date_local": "Fri Dec 04 2026, 12:00 AM PT",
    "verification_state": "DISCOVERED"
   },
   {
@@ -3639,82 +3621,86 @@
    "score": 4.3,
    "date_local": "Thu Dec 03 2026, 12:00 AM PT",
    "verification_state": "DISCOVERED"
-  },
-  {
-   "source": "Google News: Cal/Stanford volleyball",
-   "kind": "rss",
-   "title": "Licensable picture: Stanford Erika Sayer (22) misses a ball during the second round of the NCAA Division I Women's Volleyball Championship at Tower - Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPU2JVX3d5ckxnWTEwTlBET2FrT19pYXN2SDd6UTJYRzNEQkpKaXVRam9kaDBHZ25DMzREVm5IbFVzdnZEQmhvc01MMjFGYk5TWWRyYjVhTUo2NWxqQWhuOGRtbHlPWUl3SHJwYVN6THRyX2dRdWZCVFk5QnpKZXhrVW12QjBieGtsYU5XN1NBYzJyMGtXNmJCcTZfNzYyLWxQeEtnbVMtc3BaMlc2Q3p6bkhLeDJhVnpmeVVFTy01MGM3alEwYlhzVzlXZDllckJxTTdHazFiX1dreWxLYUp6NDR1cWNsU1VTZWsxM0VtcEo3SU5JU2NSQ0tBMXd2dlFvMDc5bkpBVXZHQlR5SlBTSEJEWFVUeWVneFZ4U18zMENBUG1XQU1xSVM0ellKR1I3eVJvaWVKMnh0NzZoU0J4QUExMzZ0LUU?oc=5",
-   "date": "2026-12-06T00:42:00+00:00",
-   "is_event": false,
-   "summary": "Licensable picture: Stanford Erika Sayer (22) misses a ball during the second round of the NCAA Division I Women's Volleyball Championship at Tower Reuters Connect",
-   "relevance": 3.3,
-   "why": [
-    "volleyball",
-    "adult/format cue",
-    "place:stanford",
-    "college"
-   ],
-   "recency": 0.32,
-   "score": 3.62,
-   "date_local": "Sat Dec 05 2026, 04:42 PM PT",
-   "verification_state": "DISCOVERED"
   }
  ],
  "source_log": [
   {
    "source": "Google News: NCVA",
    "ok": true,
-   "items": 17,
-   "secs": 0.3
-  },
-  {
-   "source": "Google News: Sacramento volleyball",
-   "ok": true,
-   "items": 64,
-   "secs": 0.3
-  },
-  {
-   "source": "Google News: grass volleyball California",
-   "ok": true,
-   "items": 22,
+   "items": 16,
    "secs": 0.3
   },
   {
    "source": "Google News: volleyball open gym California",
    "ok": true,
-   "items": 10,
+   "items": 11,
    "secs": 0.3
   },
   {
-   "source": "Google News: San Francisco volleyball",
+   "source": "Google News: Sacramento volleyball",
    "ok": true,
-   "items": 44,
+   "items": 60,
+   "secs": 0.3
+  },
+  {
+   "source": "Google News: grass volleyball California",
+   "ok": true,
+   "items": 23,
+   "secs": 0.3
+  },
+  {
+   "source": "Google News: Oakland/East Bay volleyball",
+   "ok": true,
+   "items": 68,
    "secs": 0.4
   },
   {
    "source": "Google News: San Jose/South Bay volleyball",
    "ok": true,
-   "items": 67,
+   "items": 57,
    "secs": 0.4
   },
   {
-   "source": "Google News: Oakland/East Bay volleyball",
+   "source": "Google News: San Francisco volleyball",
    "ok": true,
-   "items": 66,
+   "items": 57,
    "secs": 0.4
   },
   {
-   "source": "Google News: Bay Area pro volleyball (LOVB/AU/PVF/AVP)",
+   "source": "Meetup: San Jose Pickup Volleyball",
    "ok": true,
-   "items": 76,
+   "items": 0,
+   "secs": 0.1
+  },
+  {
+   "source": "Google News: Santa Cruz beach volleyball",
+   "ok": true,
+   "items": 59,
    "secs": 0.5
+  },
+  {
+   "source": "Meetup: MP Volleyball",
+   "ok": true,
+   "items": 0,
+   "secs": 0.2
   },
   {
    "source": "Google News: Bay Area adult volleyball",
    "ok": true,
-   "items": 76,
+   "items": 74,
    "secs": 0.5
+  },
+  {
+   "source": "Google News: Bay Area pro volleyball (LOVB/AU/PVF/AVP)",
+   "ok": true,
+   "items": 75,
+   "secs": 0.6
+  },
+  {
+   "source": "Meetup ICS: San Jose Pickup Volleyball",
+   "ok": true,
+   "items": 0,
+   "secs": 0.1
   },
   {
    "source": "Meetup: Oakland Intermediate Outdoor Volleyball",
@@ -3729,34 +3715,16 @@
    "secs": 0.2
   },
   {
-   "source": "Meetup: MP Volleyball",
-   "ok": true,
-   "items": 0,
-   "secs": 0.2
-  },
-  {
-   "source": "Meetup: San Jose Pickup Volleyball",
-   "ok": true,
-   "items": 0,
-   "secs": 0.3
-  },
-  {
-   "source": "Google News: Cal/Stanford volleyball",
-   "ok": true,
-   "items": 53,
-   "secs": 0.4
-  },
-  {
-   "source": "Meetup ICS: San Jose Pickup Volleyball",
-   "ok": true,
-   "items": 0,
-   "secs": 0.3
-  },
-  {
    "source": "Meetup: Adult Volleyball Program (Sacramento)",
    "ok": true,
    "items": 6,
-   "secs": 0.3
+   "secs": 0.2
+  },
+  {
+   "source": "Meetup ICS: MP Volleyball",
+   "ok": true,
+   "items": 0,
+   "secs": 0.2
   },
   {
    "source": "Meetup ICS: Livermore Pickup Beach Volleyball",
@@ -3765,34 +3733,28 @@
    "secs": 0.2
   },
   {
-   "source": "Meetup ICS: MP Volleyball",
-   "ok": true,
-   "items": 0,
-   "secs": 0.3
-  },
-  {
    "source": "Meetup ICS: Adult Volleyball Program (Sacramento)",
    "ok": true,
    "items": 6,
-   "secs": 0.4
-  },
-  {
-   "source": "Google News: Santa Cruz beach volleyball",
-   "ok": true,
-   "items": 61,
-   "secs": 1.1
+   "secs": 0.2
   },
   {
    "source": "Volleyball Magazine",
    "ok": true,
    "items": 10,
+   "secs": 0.2
+  },
+  {
+   "source": "Google News: Cal/Stanford volleyball",
+   "ok": true,
+   "items": 52,
    "secs": 0.5
   },
   {
    "source": "USA Volleyball news",
    "ok": true,
    "items": 0,
-   "secs": 0.6
+   "secs": 0.3
   },
   {
    "source": "NCVA",
@@ -3800,22 +3762,21 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "source": "Bay Area Volleyball (WP)",
-   "ok": true,
-   "items": 0,
-   "secs": 0.6
-  },
-  {
-   "source": "Campbell news flash",
-   "ok": true,
-   "items": 6,
-   "secs": 0.5
+   "source": "Redwood City calendar",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "San Mateo news flash",
    "ok": true,
    "items": 7,
-   "secs": 0.7
+   "secs": 0.5
+  },
+  {
+   "source": "Campbell news flash",
+   "ok": true,
+   "items": 4,
+   "secs": 0.6
   },
   {
    "source": "Milpitas news flash",
@@ -3827,25 +3788,25 @@
    "source": "Milpitas calendar",
    "ok": true,
    "items": 0,
+   "secs": 0.5
+  },
+  {
+   "source": "Hayward Rec (HARD) news flash",
+   "ok": true,
+   "items": 4,
    "secs": 0.6
+  },
+  {
+   "source": "SF Rec & Park calendar",
+   "ok": true,
+   "items": 4,
+   "secs": 1.0
   },
   {
    "source": "Off the Block",
    "ok": true,
    "items": 10,
    "secs": 1.1
-  },
-  {
-   "source": "Napa news flash",
-   "ok": true,
-   "items": 7,
-   "secs": 0.7
-  },
-  {
-   "source": "SF Rec & Park calendar",
-   "ok": true,
-   "items": 4,
-   "secs": 1.3
   },
   {
    "source": "Campbell calendar",
@@ -3856,38 +3817,56 @@
   {
    "source": "SF Rec & Park news (CivicPlus)",
    "ok": true,
-   "items": 47,
-   "secs": 1.4
+   "items": 42,
+   "secs": 1.1
+  },
+  {
+   "source": "Bay Area Volleyball (WP)",
+   "ok": true,
+   "items": 0,
+   "secs": 1.2
+  },
+  {
+   "source": "Hayward Rec (HARD) calendar",
+   "ok": true,
+   "items": 7,
+   "secs": 0.6
   },
   {
    "source": "Google News: Sunnyvale adult/open-gym volleyball",
    "ok": true,
-   "items": 15,
+   "items": 16,
    "secs": 0.3
   },
   {
-   "source": "Cosumnes CSD news",
+   "source": "El Cerrito news",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "secs": 0.5
   },
   {
    "source": "Google News: Menlo Park adult/open-gym volleyball",
    "ok": true,
-   "items": 17,
+   "items": 18,
    "secs": 0.3
   },
   {
-   "source": "Redwood City calendar",
+   "source": "Google News: Mountain View adult/open-gym volleyball",
    "ok": true,
-   "items": 34,
-   "secs": 1.5
+   "items": 47,
+   "secs": 0.4
   },
   {
    "source": "Google News: Redwood City adult/open-gym volleyball",
    "ok": true,
-   "items": 26,
-   "secs": 0.4
+   "items": 24,
+   "secs": 0.3
+  },
+  {
+   "source": "Google News: Folsom adult/open-gym volleyball",
+   "ok": true,
+   "items": 30,
+   "secs": 0.3
   },
   {
    "source": "Google News: Walnut Creek adult/open-gym volleyball",
@@ -3896,15 +3875,9 @@
    "secs": 0.3
   },
   {
-   "source": "Google News: Mountain View adult/open-gym volleyball",
+   "source": "Google News: Emeryville adult/open-gym volleyball",
    "ok": true,
-   "items": 47,
-   "secs": 0.5
-  },
-  {
-   "source": "Google News: Folsom adult/open-gym volleyball",
-   "ok": true,
-   "items": 30,
+   "items": 1,
    "secs": 0.3
   },
   {
@@ -3914,49 +3887,37 @@
    "secs": 0.2
   },
   {
-   "source": "Google News: Emeryville adult/open-gym volleyball",
-   "ok": true,
-   "items": 1,
-   "secs": 0.3
-  },
-  {
-   "source": "Hayward Rec (HARD) news flash",
-   "ok": true,
-   "items": 4,
-   "secs": 1.2
-  },
-  {
-   "source": "Google News: Napa adult/open-gym volleyball",
-   "ok": true,
-   "items": 7,
-   "secs": 0.3
-  },
-  {
    "source": "Meetup: Sunnyvale Rec Volleyball",
    "ok": true,
    "items": 10,
    "secs": 0.2
   },
   {
-   "source": "Palo Alto Online",
+   "source": "Google News: Napa adult/open-gym volleyball",
    "ok": true,
-   "items": 10,
-   "secs": 0.1
-  },
-  {
-   "source": "The Almanac (Menlo Park / RWC)",
-   "ok": true,
-   "items": 10,
-   "secs": 0.1
-  },
-  {
-   "source": "Hayward Rec (HARD) calendar",
-   "ok": true,
-   "items": 8,
-   "secs": 1.1
+   "items": 6,
+   "secs": 0.2
   },
   {
    "source": "Mountain View Voice",
+   "ok": true,
+   "items": 10,
+   "secs": 0.2
+  },
+  {
+   "source": "Meetup ICS: Sunnyvale Rec Volleyball",
+   "ok": true,
+   "items": 10,
+   "secs": 0.2
+  },
+  {
+   "source": "Cosumnes CSD news",
+   "ok": true,
+   "items": 2,
+   "secs": 0.9
+  },
+  {
+   "source": "Palo Alto Online",
    "ok": true,
    "items": 10,
    "secs": 0.2
@@ -3968,16 +3929,10 @@
    "secs": 0.3
   },
   {
-   "source": "Meetup ICS: Sunnyvale Rec Volleyball",
+   "source": "The Almanac (Menlo Park / RWC)",
    "ok": true,
    "items": 10,
    "secs": 0.2
-  },
-  {
-   "source": "Heylo: San Francisco Beach Volleyball - SFBV",
-   "ok": true,
-   "items": 4,
-   "secs": 0.1
   },
   {
    "source": "InMenlo",
@@ -3989,42 +3944,48 @@
    "source": "Heylo: SF Pickup Volleyball",
    "ok": true,
    "items": 10,
-   "secs": 0.6
+   "secs": 0.2
+  },
+  {
+   "source": "Heylo: San Francisco Beach Volleyball - SFBV",
+   "ok": true,
+   "items": 5,
+   "secs": 0.2
+  },
+  {
+   "source": "Napa news flash",
+   "ok": true,
+   "items": 7,
+   "secs": 2.9
   },
   {
    "source": "Meetup search: oakland/volleyball/",
    "ok": true,
-   "items": 15,
-   "secs": 1.8
-  },
-  {
-   "source": "Meetup search: sacramento/volleyball/",
-   "ok": true,
-   "items": 19,
+   "items": 16,
    "secs": 1.7
-  },
-  {
-   "source": "El Cerrito news",
-   "ok": true,
-   "items": 0,
-   "secs": 2.9
-  },
-  {
-   "source": "The E'ville Eye (Emeryville)",
-   "ok": true,
-   "items": 9,
-   "secs": 2.2
   },
   {
    "source": "Meetup search: san-francisco/volleyball/",
    "ok": true,
    "items": 15,
-   "secs": 2.1
+   "secs": 1.7
   },
   {
-   "source": "Meetup search: oakland/beach-volleyball/",
+   "source": "Meetup search: san-francisco/beach-volleyball/",
    "ok": true,
    "items": 19,
+   "secs": 2.0
+  },
+  {
+   "source": "Meetup search: san-jose/volleyball/",
+   "ok": true,
+   "items": 20,
+   "secs": 1.9
+  },
+  {
+   "source": "The E'ville Eye (Emeryville)",
+   "ok": true,
+   "items": 9,
    "secs": 2.1
   },
   {
@@ -4034,39 +3995,21 @@
    "secs": 1.9
   },
   {
-   "source": "Meetup search: san-jose/volleyball/",
-   "ok": true,
-   "items": 20,
-   "secs": 2.5
-  },
-  {
-   "source": "Meetup search: san-francisco/beach-volleyball/",
-   "ok": true,
-   "items": 19,
-   "secs": 3.2
-  },
-  {
    "source": "Meetup search: walnut-creek/volleyball/",
    "ok": true,
-   "items": 12,
-   "secs": 1.4
+   "items": 13,
+   "secs": 1.3
   },
   {
    "source": "Meetup search: walnut-creek/beach-volleyball/",
    "ok": true,
-   "items": 12,
-   "secs": 1.4
+   "items": 13,
+   "secs": 1.3
   },
   {
    "source": "Meetup search: sunnyvale/volleyball/",
    "ok": true,
    "items": 21,
-   "secs": 1.5
-  },
-  {
-   "source": "Meetup search: emeryville/volleyball/",
-   "ok": true,
-   "items": 14,
    "secs": 1.5
   },
   {
@@ -4076,43 +4019,67 @@
    "secs": 1.5
   },
   {
-   "source": "Meetup search: sacramento/beach-volleyball/",
+   "source": "Meetup search: oakland/beach-volleyball/",
    "ok": true,
-   "items": 18,
-   "secs": 4.1
-  },
-  {
-   "source": "Meetup search: folsom",
-   "ok": true,
-   "items": 19,
-   "secs": 1.9
-  },
-  {
-   "source": "Meetup search: santa-cruz",
-   "ok": true,
-   "items": 12,
-   "secs": 1.5
-  },
-  {
-   "source": "Meetup search: mountain-view/volleyball/",
-   "ok": true,
-   "items": 21,
-   "secs": 3.1
-  },
-  {
-   "source": "Meetup search: napa",
-   "ok": true,
-   "items": 12,
-   "secs": 2.2
+   "items": 20,
+   "secs": 3.5
   },
   {
    "source": "Meetup search: redwood-city",
    "ok": true,
    "items": 21,
-   "secs": 3.9
+   "secs": 1.5
   },
   {
-   "source": "Reclub: 510vb",
+   "source": "Meetup search: sacramento/volleyball/",
+   "ok": true,
+   "items": 19,
+   "secs": 3.5
+  },
+  {
+   "source": "Meetup search: sacramento/beach-volleyball/",
+   "ok": true,
+   "items": 17,
+   "secs": 3.5
+  },
+  {
+   "source": "Meetup search: mountain-view/volleyball/",
+   "ok": true,
+   "items": 21,
+   "secs": 1.7
+  },
+  {
+   "source": "Meetup search: emeryville/volleyball/",
+   "ok": true,
+   "items": 14,
+   "secs": 1.7
+  },
+  {
+   "source": "Meetup search: napa",
+   "ok": true,
+   "items": 12,
+   "secs": 1.5
+  },
+  {
+   "source": "Meetup search: folsom",
+   "ok": true,
+   "items": 20,
+   "secs": 1.7
+  },
+  {
+   "source": "Meetup search: santa-cruz",
+   "ok": true,
+   "items": 12,
+   "secs": 1.9
+  },
+  {
+   "source": "Reclub: 209/925 Volleyball Club",
+   "ok": true,
+   "items": 0,
+   "secs": 1.3
+  },
+  {
+   "source": "Reclub: Aces & Kings",
    "ok": true,
    "items": 0,
    "secs": 1.3
@@ -4124,13 +4091,7 @@
    "secs": 1.3
   },
   {
-   "source": "Reclub: 209/925 Volleyball Club",
-   "ok": true,
-   "items": 0,
-   "secs": 1.3
-  },
-  {
-   "source": "Reclub: Aces & Kings",
+   "source": "Reclub: 510vb",
    "ok": true,
    "items": 0,
    "secs": 1.3
@@ -4151,25 +4112,25 @@
    "source": "Reclub: ~BB+ Volleyball Doubles",
    "ok": true,
    "items": 1,
-   "secs": 2.1
-  },
-  {
-   "source": "Reclub: Fremont Volleyball Open Gym",
-   "ok": true,
-   "items": 0,
-   "secs": 1.3
+   "secs": 3.3
   },
   {
    "source": "Reclub: East Bay Volleyball",
    "ok": true,
    "items": 1,
-   "secs": 2.4
+   "secs": 2.0
+  },
+  {
+   "source": "Reclub: Fremont Volleyball Open Gym",
+   "ok": true,
+   "items": 0,
+   "secs": 1.2
   },
   {
    "source": "Reclub: Good Vibes Volleyball",
    "ok": true,
-   "items": 3,
-   "secs": 2.6
+   "items": 4,
+   "secs": 2.8
   },
   {
    "source": "Reclub: GYA Volleyball",
@@ -4180,19 +4141,13 @@
    "source": "Reclub: Hayward Area Recreation Division Volleyball",
    "ok": true,
    "items": 0,
-   "secs": 1.1
-  },
-  {
-   "source": "Reclub: HH Volleyball",
-   "ok": true,
-   "items": 1,
-   "secs": 2.6
+   "secs": 1.2
   },
   {
    "source": "Reclub: G1 sports - volleyball",
    "ok": true,
    "items": 5,
-   "secs": 7.3
+   "secs": 6.6
   },
   {
    "source": "Reclub: High Tide Adult Volleyball Drop In",
@@ -4201,22 +4156,22 @@
    "secs": 1.1
   },
   {
+   "source": "Reclub: BSH East Bay Volleyball 🏐",
+   "ok": true,
+   "items": 11,
+   "secs": 12.6
+  },
+  {
+   "source": "Reclub: HH Volleyball",
+   "ok": true,
+   "items": 1,
+   "secs": 2.5
+  },
+  {
    "source": "Reclub: Live oak volleyball",
    "ok": true,
    "items": 0,
    "secs": 1.1
-  },
-  {
-   "source": "Reclub: BSH East Bay Volleyball 🏐",
-   "ok": true,
-   "items": 11,
-   "secs": 13.7
-  },
-  {
-   "source": "Reclub: Pleasant Hill Grass Volleyball, Sun 2:00",
-   "ok": true,
-   "items": 1,
-   "secs": 2.3
   },
   {
    "source": "Reclub: Alameda beach & Marina Park Volleyball",
@@ -4225,10 +4180,16 @@
    "secs": 1.1
   },
   {
+   "source": "Reclub: Pleasant Hill Grass Volleyball, Sun 2:00",
+   "ok": true,
+   "items": 1,
+   "secs": 2.3
+  },
+  {
    "source": "Reclub: Matcha",
    "ok": true,
    "items": 0,
-   "secs": 1.2
+   "secs": 1.3
   },
   {
    "source": "Reclub: Monterey Volleyball",
@@ -4237,22 +4198,22 @@
    "secs": 1.5
   },
   {
-   "source": "Reclub: Oakland/Berkeley outdoor pick up game! (W Meri)",
-   "ok": true,
-   "items": 0,
-   "secs": 1.2
-  },
-  {
    "source": "Reclub: Bay Area Open Gyms",
    "ok": true,
    "items": 12,
-   "secs": 16.4
+   "secs": 15.4
+  },
+  {
+   "source": "Reclub: Oakland/Berkeley outdoor pick up game! (W Meri)",
+   "ok": true,
+   "items": 0,
+   "secs": 1.1
   },
   {
    "source": "Reclub: Pacifica Ignite Volleyball Club",
    "ok": true,
    "items": 0,
-   "secs": 1.2
+   "secs": 1.1
   },
   {
    "source": "Reclub: Volleyball Training and Playing. San Francisco",
@@ -4264,7 +4225,7 @@
    "source": "Reclub: Red Rock Alameda Open Gyms",
    "ok": true,
    "items": 0,
-   "secs": 1.1
+   "secs": 1.2
   },
   {
    "source": "Reclub: Rancho Cordova OVB",
@@ -4276,25 +4237,25 @@
    "source": "Reclub: Sac Attack Volleyball",
    "ok": true,
    "items": 0,
-   "secs": 1.2
-  },
-  {
-   "source": "Reclub: San Joaquin County Open Volleyball Gyms",
-   "ok": true,
-   "items": 10,
-   "secs": 5.9
-  },
-  {
-   "source": "Reclub: Mountain View Volleyball Club",
-   "ok": true,
-   "items": 10,
-   "secs": 10.2
+   "secs": 1.0
   },
   {
    "source": "Reclub: Dynasty Volleyball",
    "ok": true,
    "items": 5,
-   "secs": 5.9
+   "secs": 5.0
+  },
+  {
+   "source": "Reclub: Mountain View Volleyball Club",
+   "ok": true,
+   "items": 10,
+   "secs": 10.1
+  },
+  {
+   "source": "Reclub: San Joaquin County Open Volleyball Gyms",
+   "ok": true,
+   "items": 10,
+   "secs": 6.1
   },
   {
    "source": "Reclub: San Francisco Women's Volleyball",
@@ -4306,6 +4267,12 @@
    "source": "Reclub: SkillSet 🏐 Bay Area",
    "ok": true,
    "items": 0,
+   "secs": 1.4
+  },
+  {
+   "source": "Reclub: Hayward - SMASH Bay Athletics",
+   "ok": true,
+   "items": 0,
    "secs": 1.1
   },
   {
@@ -4315,28 +4282,16 @@
    "secs": 1.2
   },
   {
-   "source": "Reclub: Hayward - SMASH Bay Athletics",
-   "ok": true,
-   "items": 0,
-   "secs": 1.3
-  },
-  {
    "source": "Reclub: SpikeRight Volleyball Open Gyms",
    "ok": true,
    "items": 0,
-   "secs": 1.3
+   "secs": 1.2
   },
   {
    "source": "Reclub: SVVC: Bay Area Volleyball Classes and Clinics",
    "ok": true,
    "items": 8,
-   "secs": 1.1
-  },
-  {
-   "source": "Reclub: The Golden State Volleyball Club",
-   "ok": true,
-   "items": 0,
-   "secs": 1.1
+   "secs": 1.2
   },
   {
    "source": "Reclub: TheBlock",
@@ -4345,10 +4300,16 @@
    "secs": 1.0
   },
   {
+   "source": "Reclub: The Golden State Volleyball Club",
+   "ok": true,
+   "items": 0,
+   "secs": 1.1
+  },
+  {
    "source": "Reclub: Tri-City Volleyball",
    "ok": true,
    "items": 0,
-   "secs": 1.2
+   "secs": 1.1
   },
   {
    "source": "Reclub: Tyrants Volleyball Club",
@@ -4372,13 +4333,25 @@
    "source": "Watch: SF Rec & Park – Fall 2026 adult drop-in volleyball",
    "ok": true,
    "items": 0,
-   "secs": 1.4
+   "secs": 0.9
   },
   {
-   "source": "Watch: Emeryville – Open Gym Volleyball, Emeryville Cente",
+   "source": "Watch: SF Rec & Park – Drop-in Volleyball (Advanced), Eur",
    "ok": true,
    "items": 0,
-   "secs": 1.4
+   "secs": 0.9
+  },
+  {
+   "source": "Watch: SF Rec & Park – Drop-in Adult Volleyball (Advanced",
+   "ok": true,
+   "items": 0,
+   "secs": 0.9
+  },
+  {
+   "source": "Watch: SF Rec & Park Adult Sports Leagues (incl. Advanced",
+   "ok": true,
+   "items": 0,
+   "secs": 0.9
   },
   {
    "source": "Watch: Crown Memorial State Beach volleyball courts (info",
@@ -4387,46 +4360,28 @@
    "secs": 0.2
   },
   {
-   "source": "Watch: SF Rec & Park Adult Sports Leagues (incl. Advanced",
-   "ok": true,
-   "items": 0,
-   "secs": 1.7
-  },
-  {
-   "source": "Watch: Milpitas Sports Center – Adult Drop-in Volleyball",
-   "ok": true,
-   "items": 0,
-   "secs": 0.4
-  },
-  {
    "source": "Watch: UC Berkeley RecWell – Volleyball open rec (RSF)",
    "ok": true,
    "items": 0,
-   "secs": 2.0
-  },
-  {
-   "source": "Watch: SF Rec & Park – Drop-in Adult Volleyball (Advanced",
-   "ok": true,
-   "items": 0,
-   "secs": 2.1
-  },
-  {
-   "source": "Watch: Berkeley – Adult Volleyball, James Kenney Communit",
-   "ok": true,
-   "items": 0,
-   "secs": 2.4
-  },
-  {
-   "source": "Watch: SF Rec & Park – Drop-in Volleyball (Advanced), Eur",
-   "ok": true,
-   "items": 0,
-   "secs": 2.4
+   "secs": 1.4
   },
   {
    "source": "Watch: Campbell – Adult Open Gym Volleyball, Campbell Com",
    "ok": true,
    "items": 0,
-   "secs": 0.9
+   "secs": 0.5
+  },
+  {
+   "source": "Watch: Milpitas Sports Center – Adult Drop-in Volleyball",
+   "ok": true,
+   "items": 0,
+   "secs": 0.7
+  },
+  {
+   "source": "Watch: Berkeley – Adult Volleyball, James Kenney Communit",
+   "ok": true,
+   "items": 0,
+   "secs": 1.9
   },
   {
    "source": "Watch: Redwood City – Drop-in Volleyball, Armory",
@@ -4435,40 +4390,46 @@
    "secs": 0.8
   },
   {
-   "source": "Watch: Pleasanton – Open Gym Volleyball, Pleasanton Middl",
+   "source": "Watch: San Mateo – Adult Drop-in Volleyball, MLK Communit",
    "ok": true,
    "items": 0,
-   "secs": 0.6
+   "secs": 0.8
+  },
+  {
+   "source": "Watch: Daly City – Open Gym (Drop-in) Volleyball, Westlak",
+   "ok": true,
+   "items": 0,
+   "secs": 0.5
   },
   {
    "source": "Watch: Concord – Adult Volleyball (league play)",
    "ok": true,
    "items": 1,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
-   "source": "Watch: San Mateo – Adult Drop-in Volleyball, MLK Communit",
+   "source": "Watch: Pleasanton – Open Gym Volleyball, Pleasanton Middl",
    "ok": true,
    "items": 0,
-   "secs": 2.0
+   "secs": 0.4
+  },
+  {
+   "source": "Watch: Emeryville – Open Gym Volleyball, Emeryville Cente",
+   "ok": true,
+   "items": 0,
+   "secs": 3.1
+  },
+  {
+   "source": "Watch: Davis – Open Gym Volleyball, Davis Senior High Sch",
+   "ok": true,
+   "items": 0,
+   "secs": 0.2
   },
   {
    "source": "Watch: Benicia – Adult Open Gym Volleyball, City Gym",
    "ok": true,
    "items": 0,
    "secs": 0.5
-  },
-  {
-   "source": "Watch: Davis – Open Gym Volleyball, Davis Senior High Sch",
-   "ok": true,
-   "items": 0,
-   "secs": 0.1
-  },
-  {
-   "source": "Watch: Sunnyvale – Drop-in Gym Volleyball, Sunnyvale Indo",
-   "ok": true,
-   "items": 0,
-   "secs": 3.0
   },
   {
    "source": "Watch: Napa – Adult Drop-in Volleyball, Harvest Recreatio",
@@ -4483,28 +4444,22 @@
    "secs": 0.4
   },
   {
-   "source": "Watch: Daly City – Open Gym (Drop-in) Volleyball, Westlak",
+   "source": "Watch: Mountain View – Adult Drop-in Volleyball, Sports P",
    "ok": true,
    "items": 0,
-   "secs": 2.6
+   "secs": 3.2
   },
   {
    "source": "Watch: San Jose – Drop-in Volleyball, Camden Community Ce",
    "ok": true,
    "items": 0,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "source": "Watch: Cosumnes CSD – Drop-in Volleyball, Wackford Comple",
    "ok": true,
    "items": 0,
-   "secs": 0.7
-  },
-  {
-   "source": "Watch: Mountain View – Adult Drop-in Volleyball, Sports P",
-   "ok": true,
-   "items": 0,
-   "secs": 3.8
+   "secs": 1.1
   },
   {
    "source": "Watch: Active Sports Club Oakland – volleyball open gym",
@@ -4516,43 +4471,55 @@
    "source": "Watch: SportsHouse Redwood City – Adult Volleyball drop-i",
    "ok": true,
    "items": 0,
-   "secs": 0.3
-  },
-  {
-   "source": "Watch: Basketball Nation – Adult Volleyball Open Gym (Dre",
-   "ok": true,
-   "items": 0,
    "secs": 0.2
   },
   {
-   "source": "Watch: Menlo Park – Adult Drop-in Volleyball, Arrillaga F",
+   "source": "Watch: Sunnyvale – Drop-in Gym Volleyball, Sunnyvale Indo",
    "ok": true,
    "items": 0,
-   "secs": 4.3
+   "secs": 4.1
   },
   {
    "source": "Watch: IVL Open Gym – Wilcox High School (adult only)",
    "ok": true,
    "items": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "source": "Watch: YMCA of Silicon Valley – court sports (volleyball)",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.1
+  },
+  {
+   "source": "Watch: Stanford sand volleyball courts – postdoc pickup",
+   "ok": true,
+   "items": 0,
+   "secs": 1.8
+  },
+  {
+   "source": "Watch: Basketball Nation – Adult Volleyball Open Gym (Dre",
+   "ok": true,
+   "items": 0,
+   "secs": 1.4
   },
   {
    "source": "Watch: Stonewall Sports SF – indoor volleyball (LGBTQ+)",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
-   "source": "Watch: OutLoud Sports SF – volleyball (queer+)",
+   "source": "Watch: Volo Sports SF – volleyball leagues, drop-ins & pi",
+   "ok": true,
+   "items": 1,
+   "secs": 1.2
+  },
+  {
+   "source": "Watch: Menlo Park – Adult Drop-in Volleyball, Arrillaga F",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 5.3
   },
   {
    "source": "Watch: Play in the Bay / SF Spikers",
@@ -4561,22 +4528,16 @@
    "secs": 0.1
   },
   {
-   "source": "Watch: Volo Sports SF – volleyball leagues, drop-ins & pi",
+   "source": "Watch: OutLoud Sports SF – volleyball (queer+)",
    "ok": true,
    "items": 0,
-   "secs": 0.8
+   "secs": 0.3
   },
   {
    "source": "Watch: ZogSports SF & East Bay – adult volleyball",
    "ok": true,
    "items": 0,
-   "secs": 0.8
-  },
-  {
-   "source": "Watch: VolleyNation (grass tournaments)",
-   "ok": true,
-   "items": 0,
-   "secs": 0.1
+   "secs": 0.9
   },
   {
    "source": "Watch: The League Sports (TLS)",
@@ -4585,7 +4546,7 @@
    "secs": 0.2
   },
   {
-   "source": "Watch: CBVA – California Beach Volleyball Association (No",
+   "source": "Watch: VolleyNation (grass tournaments)",
    "ok": true,
    "items": 0,
    "secs": 0.2
@@ -4594,13 +4555,19 @@
    "source": "Watch: NCVA – Adult league/tournaments",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.3
   },
   {
    "source": "Watch: VBmatch.com – coed & reverse-coed leagues, grass t",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.3
+  },
+  {
+   "source": "Watch: CBVA – California Beach Volleyball Association (No",
+   "ok": true,
+   "items": 0,
+   "secs": 0.4
   },
   {
    "source": "Watch: All Out Sports League – adult volleyball",
@@ -4609,40 +4576,22 @@
    "secs": 0.1
   },
   {
-   "source": "Watch: GoodRec – open play volleyball (Bay Area)",
-   "ok": true,
-   "items": 0,
-   "secs": 0.2
-  },
-  {
    "source": "Watch: Xoso Sport & Social – volleyball (Sacramento & Roc",
-   "ok": true,
-   "items": 0,
-   "secs": 0.7
-  },
-  {
-   "source": "Watch: Walnut Creek – Drop-in Volleyball, Tice Valley Gym",
-   "ok": true,
-   "items": 0,
-   "secs": 5.6
-  },
-  {
-   "source": "Watch: Folsom – Adult Drop-in Volleyball, Folsom Middle S",
-   "ok": true,
-   "items": 0,
-   "secs": 3.7
-  },
-  {
-   "source": "Watch: Menlo Park – PerfectMind drop-in volleyball bookin",
    "ok": true,
    "items": 0,
    "secs": 0.5
   },
   {
-   "source": "Watch: Santa Cruz Main Beach volleyball courts (pickup)",
+   "source": "Watch: GoodRec – open play volleyball (Bay Area)",
    "ok": true,
-   "items": 1,
-   "secs": 3.7
+   "items": 0,
+   "secs": 0.3
+  },
+  {
+   "source": "Watch: Menlo Park – PerfectMind drop-in volleyball bookin",
+   "ok": true,
+   "items": 0,
+   "secs": 0.6
   },
   {
    "source": "Watch: Alameda Rec & Parks – Adult Open Gym (volleyball),",
@@ -4650,58 +4599,35 @@
    "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
-   "source": "Watch: Stanford sand volleyball courts – postdoc pickup",
+   "source": "Watch: Folsom – Adult Drop-in Volleyball, Folsom Middle S",
+   "ok": true,
+   "items": 0,
+   "secs": 5.5
+  },
+  {
+   "source": "Watch: Santa Cruz Main Beach volleyball courts (pickup)",
    "ok": true,
    "items": 1,
-   "secs": 3.8
+   "secs": 4.7
   },
   {
    "source": "Watch: Redwood City – Open Gym (Armory & Red Morton)",
    "ok": true,
-   "items": 1,
-   "secs": 3.2
+   "items": 0,
+   "secs": 7.1
+  },
+  {
+   "source": "Watch: Walnut Creek – Drop-in Volleyball, Tice Valley Gym",
+   "ok": true,
+   "items": 0,
+   "secs": 13.7
   }
  ],
  "blocked_cities": {
   "Sunnyvale": {
-   "events": 30,
+   "events": 29,
    "news_and_updates": 6,
    "sample_events": [
-    {
-     "date_local": "Thu Dec 17 2026, 12:00 PM PT",
-     "title": "Co-Ed Doubles Volleyball Thursday 12PM",
-     "source": "Meetup: Sunnyvale / San Jose Volleyball",
-     "link": "https://www.meetup.com/volleyball-group/events/317786016/",
-     "verification_state": "DISCOVERED"
-    },
-    {
-     "date_local": "Thu Dec 17 2026, 02:30 PM PT",
-     "title": "Volleyball All levels 2:30 at Fairwood strip",
-     "source": "Meetup: Sunnyvale / San Jose Volleyball",
-     "link": "https://www.meetup.com/volleyball-group/events/317816411/",
-     "verification_state": "DISCOVERED"
-    },
-    {
-     "date_local": "Thu Dec 17 2026, 05:00 PM PT",
-     "title": "Sand Doubles Beach Volleyball Thursdays 5PM-830PM",
-     "source": "Meetup: Sunnyvale / San Jose Volleyball",
-     "link": "https://www.meetup.com/volleyball-group/events/316957669/",
-     "verification_state": "DISCOVERED"
-    },
-    {
-     "date_local": "Thu Dec 17 2026, 09:30 PM PT",
-     "title": "MVVC Late Night Thursday Reversed Coed",
-     "source": "Bay Area Open Gyms",
-     "link": "https://reclub.co/m/DMGIAP",
-     "verification_state": "DISCOVERED"
-    },
-    {
-     "date_local": "Thu Dec 17 2026, 09:45 PM PT",
-     "title": "MVVC Thursday Late Night Reversed Coed",
-     "source": "Mountain View Volleyball Club",
-     "link": "https://reclub.co/m/D9165F",
-     "verification_state": "DISCOVERED"
-    },
     {
      "date_local": "Fri Dec 18 2026, 12:30 PM PT",
      "title": "Lunch Time Volleyball",
@@ -4721,6 +4647,41 @@
      "title": "2️⃣9️⃣0️⃣th Doubles Volleyball Potluck 4PM-10PM",
      "source": "Meetup: Sunnyvale / San Jose Volleyball",
      "link": "https://www.meetup.com/volleyball-group/events/317817491/",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Fri Dec 18 2026, 09:30 PM PT",
+     "title": "MVVC - Men’s Open Gym info",
+     "source": "Bay Area Open Gyms",
+     "link": "https://reclub.co/m/F782WO",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Fri Dec 18 2026, 09:45 PM PT",
+     "title": "MVVC Friday Men/Coed Open Gym",
+     "source": "Mountain View Volleyball Club",
+     "link": "https://reclub.co/m/EPYO9S",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Sat Dec 19 2026, 10:00 AM PT",
+     "title": "San Jose/Peninsula Volleyball Meetup Group",
+     "source": "Bay Area Grass Meetups",
+     "link": "https://reclub.co/m/AE5MRY",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Sat Dec 19 2026, 11:00 AM PT",
+     "title": "The Grand VB Saturday Event - Fairwood",
+     "source": "Meetup: Sunnyvale / San Jose Volleyball",
+     "link": "https://www.meetup.com/volleyball-group/events/317868633/",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Sat Dec 19 2026, 01:00 PM PT",
+     "title": "Co-Ed Doubles Volleyball Saturday 1PM",
+     "source": "Meetup: Sunnyvale / San Jose Volleyball",
+     "link": "https://www.meetup.com/volleyball-group/events/317786020/",
      "verification_state": "DISCOVERED"
     }
    ],
@@ -4755,23 +4716,9 @@
    "sources_failed": 0
   },
   "Mountain View": {
-   "events": 14,
+   "events": 13,
    "news_and_updates": 0,
    "sample_events": [
-    {
-     "date_local": "Thu Dec 17 2026, 09:30 PM PT",
-     "title": "MVVC Late Night Thursday Reversed Coed",
-     "source": "Bay Area Open Gyms",
-     "link": "https://reclub.co/m/DMGIAP",
-     "verification_state": "DISCOVERED"
-    },
-    {
-     "date_local": "Thu Dec 17 2026, 09:45 PM PT",
-     "title": "MVVC Thursday Late Night Reversed Coed",
-     "source": "Mountain View Volleyball Club",
-     "link": "https://reclub.co/m/D9165F",
-     "verification_state": "DISCOVERED"
-    },
     {
      "date_local": "Fri Dec 18 2026, 05:00 PM PT",
      "title": "Sand doubles @ alza",
@@ -4813,6 +4760,20 @@
      "source": "Mountain View Volleyball Club",
      "link": "https://reclub.co/m/UR0X3D",
      "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Sun Dec 20 2026, 11:00 AM PT",
+     "title": "SVVC: Weekly Volleyball Clinic (Beg/Int) : Mountain View",
+     "source": "SVVC: Bay Area Volleyball Classes and Clinics",
+     "link": "https://reclub.co/m/8QILCI",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Sun Dec 20 2026, 08:30 PM PT",
+     "title": "MVVC Sunday Reverse Coed",
+     "source": "Mountain View Volleyball Club",
+     "link": "https://reclub.co/m/CKDXJA",
+     "verification_state": "DISCOVERED"
     }
    ],
    "sample_news": [],
@@ -4829,28 +4790,22 @@
   },
   "Redwood City": {
    "events": 1,
-   "news_and_updates": 1,
+   "news_and_updates": 0,
    "sample_events": [
     {
-     "date_local": "Fri Dec 18 2026, 04:00 PM PT",
+     "date_local": "Fri Dec 18 2026, 03:00 PM PT",
      "title": "Intermediate/Advanced Adults Volleyball",
      "source": "Meetup: Redwood Shores/City Grass Volleyball Meetup Group",
      "link": "https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317405386/",
      "verification_state": "DISCOVERED"
     }
    ],
-   "sample_news": [
-    {
-     "title": "Updated: Redwood City – Open Gym (Armory & Red Morton)",
-     "source": "Page watch",
-     "link": "https://www.redwoodcity.org/departments/parks-recreation-and-community-services/sports/open-gym"
-    }
-   ],
-   "sources_ok": 5,
-   "sources_failed": 0
+   "sample_news": [],
+   "sources_ok": 4,
+   "sources_failed": 1
   },
   "Walnut Creek": {
-   "events": 1,
+   "events": 2,
    "news_and_updates": 0,
    "sample_events": [
     {
@@ -4858,6 +4813,13 @@
      "title": "Walnut Creek CO ED Volleyball High Intermediate level",
      "source": "SF Pickup Volleyball",
      "link": "https://www.heylo.com/event/4d590289-0afb-4a3b-a40d-fc2b676277ed",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Tue Dec 29 2026, 07:50 PM PT",
+     "title": "Walnut Creek CO ED Volleyball High Intermediate level",
+     "source": "SF Pickup Volleyball",
+     "link": "https://www.heylo.com/event/b12bd894-86c7-45c9-a4c2-22c11cbbf226",
      "verification_state": "DISCOVERED"
     }
    ],
@@ -4870,17 +4832,17 @@
    "news_and_updates": 0,
    "sample_events": [
     {
-     "date_local": "Thu Dec 17 2026, 05:00 PM PT",
-     "title": "Thursday Night Volleyball",
-     "source": "Meetup: Folsom Intermediate Sand Volleyball",
-     "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317613029/",
-     "verification_state": "DISCOVERED"
-    },
-    {
      "date_local": "Mon Dec 21 2026, 05:00 PM PT",
      "title": "Monday night Intermediate Quads & 3's",
      "source": "Meetup: Folsom Intermediate Sand Volleyball",
      "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317665827/",
+     "verification_state": "DISCOVERED"
+    },
+    {
+     "date_local": "Thu Dec 24 2026, 05:00 PM PT",
+     "title": "Thursday Night Volleyball",
+     "source": "Meetup: Folsom Intermediate Sand Volleyball",
+     "link": "https://www.meetup.com/folsom-int-volleyball-group/events/317709426/",
      "verification_state": "DISCOVERED"
     }
    ],

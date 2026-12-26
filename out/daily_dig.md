@@ -1,30 +1,15 @@
-# The Daily Dig – 2026-12-25 12:17 PM PT
+# The Daily Dig – 2026-12-26 11:09 AM PT
 
-108 upcoming sessions/events and 15 news/updates (from 164 sources; 3 failed).
+100 upcoming sessions/events and 13 news/updates (from 164 sources; 3 failed).
 All items are **leads (DISCOVERED)**. Confirm on the linked organizer page before posting.
 
 ## Upcoming (next 21 days)
 
 
-### Friday, Dec 25
-- **3:30 PM** [Girls' VB (Marina District)](https://reclub.co/m/24Y6I6) — George R. Moscone Recreation Center · San Francisco Women's Volleyball
-- **4:00 PM** [2️⃣9️⃣1️⃣st Doubles Volleyball Potluck 4PM-10PM](https://www.meetup.com/volleyball-group/events/317894745/) — Sunnyvale / San Jose Volleyball
-- **4:00 PM** [Intermediate/Advanced Adults Volleyball](https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317200887/) — Redwood Shores/City Grass Volleyball Meetup Group
-- **5:30 PM** [Drop In: Women's Indoor VB #49802](https://reclub.co/m/17L8CA) — George R. Moscone Recreation Center · San Francisco Women's Volleyball
-- **5:45 PM** [Volleyball Pickup with Gabriel](https://reclub.co/m/33WRNC) — Hagan Community Park · Rancho Cordova OVB
-- **6:30 PM** [Drop In: Tween+Women's Indoor VB (12+)](https://reclub.co/m/TP6M2K) — Upper Noe Recreation Center · San Francisco Women's Volleyball
-- **8:00 PM** [Courtside Manteca Open Volleyball Gym](https://reclub.co/m/LU58US) — Courtside Sports Manteca · San Joaquin County Open Volleyball Gyms
-- **9:00 PM** [Open Gym Adult Volleyball 2 times a week FRI & SUN](https://www.meetup.com/adult-volleyball-program/events/317720687/) — Meetup ICS: Adult Volleyball Program (Sacramento)
-- **9:30 PM** [MVVC - Men’s Open Gym info](https://reclub.co/m/UY2ASP) — Mountain View Volleyball Club · Bay Area Open Gyms
-- **9:45 PM** [MVVC Friday Men/Coed Open Gym](https://reclub.co/m/DPOX1Q) — Mountain View Volleyball Club · Per Player $90.00 · Mountain View Volleyball Club
-- **10:00 PM** [Open Gym Adult Volleyball 2 times a week FRI & SUN](https://www.meetup.com/adult-volleyball-program/events/317721016/) — Meetup ICS: Adult Volleyball Program (Sacramento)
-
 ### Saturday, Dec 26
 - **7:30 AM** [[Pleasanton] SAT Volleyball 7:30a (CBVA beach rating A to AAA)](https://www.meetup.com/pleasanton-volleyball-beach-sand-doubles/events/317724806/) — *OASIS* Volleyball Sand Doubles [Beach Rating A or AA]
-- **9:00 AM** [Volleyball. Training and Playing](https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317725814/) — Ocean Beach Volleyball Training and Playing. San Francisco
-- **9:00 AM** [Casual Volleyball at Bowers Park 9am](https://www.meetup.com/santa-clara-casual-volleyball/events/317780448/) — Santa Clara Casual Volleyball
+- **9:00 AM** [Volleyball. Training and Playing.](https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317725833/) — Ocean Beach Volleyball Training and Playing. San Francisco
 - **10:00 AM** [San Jose/Peninsula Volleyball Meetup Group](https://reclub.co/m/QT4SQ7) — Las Palmas Park · Free · Bay Area Grass Meetups
-- **11:00 AM** [SVVC: Weekly Volleyball Clinic (Beg/Int)](https://reclub.co/m/YFQ36E) — SVVC: Bay Area Volleyball Classes and Clinics
 - **11:00 AM** [4v4s Intermediate-Advance Beach Volleyball (Saturday @11am)](https://www.meetup.com/san-francisco-beach-volleyball/events/317295949/) — San Francisco Beach Volleyball
 - **1:00 PM** [Co-Ed Doubles Volleyball Saturday 1PM](https://www.meetup.com/volleyball-group/events/317862946/) — Sunnyvale / San Jose Volleyball
 - **1:00 PM** [Good Vibes](https://reclub.co/m/W5X716) — Good Vibes Volleyball
@@ -34,9 +19,6 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 - **10:00 PM** [PASSING / DIGGING - Volleyball Clinic - Beginner / Intermediate](https://reclub.co/m/5RAZR8) — Mountain View Volleyball Club · Per Player $35.00 · Mountain View Volleyball Club
 
 ### Sunday, Dec 27
-- **10:00 AM** [Sunday Volleyball @ GGP (Intermediate)](https://www.heylo.com/event/e03cad93-42dc-4c90-8e3c-1fe47cdc1731) — SF Pickup Volleyball
-- **10:00 AM** [SFBV Sunday Classes](https://www.heylo.com/event/-P7ED1jmTegzCompIG9M) — San Francisco Beach Volleyball - SFBV
-- **11:00 AM** [SVVC: Weekly Volleyball Clinic (Beg/Int) : Mountain View](https://reclub.co/m/K8APGL) — SVVC: Bay Area Volleyball Classes and Clinics
 - **11:00 AM** [Volleyball: McKinley Park 🏐](https://www.meetup.com/sacfriends/events/315875552/) — Sacramento Friends
 - **12:00 PM** [Co-Ed Doubles Volleyball Sunday 12PM](https://www.meetup.com/volleyball-group/events/317862948/) — Sunnyvale / San Jose Volleyball
 - **12:00 PM** [Volleyball @ FAIRWOOD PARK](https://www.meetup.com/sunnyvale-volleyball/events/317739983/) — Meetup ICS: Sunnyvale Grass Volleyball
@@ -47,8 +29,6 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 - **4:00 PM** [SUNDAY BEG./INT. VOLLEYBALL CLINIC](https://reclub.co/m/43U215) — Elite Sports Centers · Per Player $18.00 · Dynasty Volleyball
 - **5:00 PM** [In-Shape (Tracy) Volleyball Meet-Up](https://reclub.co/m/JKQ57F) — 101 S Tracy Blvd · San Joaquin County Open Volleyball Gyms
 - **5:30 PM** [Antioch Adult Drop-In Volleyball](https://reclub.co/m/39YC4M) — Antioch Community Center · Per Player $5.00 · San Joaquin County Open Volleyball Gyms
-- **6:00 PM** [🏐 SVVC Adult Indoor Volleyball Clinics – All Skill Levels](https://reclub.co/m/ZKDI1O) — SVVC: Bay Area Volleyball Classes and Clinics
-- **6:00 PM** [🏐 Sunday Volleyball Open Gym – SVVC (Beginner Friendly)](https://reclub.co/m/AIJZB4) — SVVC: Bay Area Volleyball Classes and Clinics
 - **8:30 PM** [MVVC Sunday Reverse Coed](https://reclub.co/m/EFGK6O) — Mountain View Volleyball Club · Per Player $90.00 · Mountain View Volleyball Club
 
 ### Monday, Dec 28
@@ -67,27 +47,25 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 ### Tuesday, Dec 29
 - **12:00 PM** [Co-Ed Doubles Volleyball Tuesday 12PM](https://www.meetup.com/volleyball-group/events/317947928/) — Sunnyvale / San Jose Volleyball
 - **12:15 PM** [Tue Tunes SC LTVB](https://www.meetup.com/santaclaralunchtimevolleyball/events/317766614/) — Santa Clara  Lunch Time VolleyBall (SC LTVB)
-- **2:00 PM** [Ten Foot Tuesdays - Reverse Coed Volleyball](https://www.heylo.com/event/b202d793-6e9f-467f-b7d1-e9bbf7666d38) — SF Pickup Volleyball
 - **5:00 PM** [Sand Doubles Beach Volleyball Tuesdays 5PM-830PM](https://www.meetup.com/volleyball-group/events/316957672/) — Sunnyvale / San Jose Volleyball
 - **6:00 PM** [Drop in: Women's Indoor VB (16+)](https://reclub.co/m/BW0LBA) — Palega Recreation Center · San Francisco Women's Volleyball
 - **6:30 PM** [BEG./INT. VOLLEYBALL CLINIC](https://reclub.co/m/T9SCJ3) — Elite Sports Centers · Per Player $18.00 · Dynasty Volleyball
 - **7:30 PM** [Antioch Adult Drop-In Volleyball](https://reclub.co/m/6S9L9B) — Antioch Community Center · Per Player $5.00 · San Joaquin County Open Volleyball Gyms
 - **7:50 PM** [Walnut Creek CO ED Volleyball High Intermediate level](https://www.heylo.com/event/b12bd894-86c7-45c9-a4c2-22c11cbbf226) — SF Pickup Volleyball
-- **8:00 PM** [In-Shape (Tracy) Open Volleyball](https://reclub.co/m/WP5J38) — San Joaquin County Open Volleyball Gyms
+- **8:00 PM** [In-Shape (Tracy) Open Volleyball](https://reclub.co/m/WP5J38) — 101 S Tracy Blvd · San Joaquin County Open Volleyball Gyms
+- **9:30 PM** [MVVC Late Night Tuesday Reversed Coed](https://reclub.co/m/WU4K8H) — Mountain View Volleyball Club · Bay Area Open Gyms
 - **9:45 PM** [MVVC Tuesday Late Night Reversed Coed](https://reclub.co/m/BJI409) — Mountain View Volleyball Club · Per Player $90.00 · Mountain View Volleyball Club
 
 ### Wednesday, Dec 30
 - **12:00 PM** [Co-Ed Doubles Volleyball Wednesday 12PM](https://www.meetup.com/volleyball-group/events/317954123/) — Sunnyvale / San Jose Volleyball
-- **12:15 PM** [Wacky Wed SC LTVB](https://www.meetup.com/santaclaralunchtimevolleyball/events/317780133/) — Santa Clara  Lunch Time VolleyBall (SC LTVB)
-- **2:00 PM** [Wednesdays in the Park](https://www.heylo.com/event/8ce2121c-9c15-4ec3-b43f-80cf987c5fb8) — SF Pickup Volleyball
-- **5:30 PM** [Stockton Stribley Community Center](https://reclub.co/m/CASNB4) — San Joaquin County Open Volleyball Gyms
+- **5:30 PM** [Stockton Stribley Community Center](https://reclub.co/m/CASNB4) — Stribley Center · Per Player $11.50 · San Joaquin County Open Volleyball Gyms
 - **6:45 PM** [COED (B/BB) open gym @UPA](https://reclub.co/m/5P5EIA) — Urban Promise Academy · Per Player $15.00 · BSH East Bay Volleyball 🏐
 - **6:45 PM** [MEN’S NET (B/BB) open gym @ICS/TCN](https://reclub.co/m/VBKPWF) — International Community School · Per Player $15.00 · BSH East Bay Volleyball 🏐
 - **8:00 PM** [WED: Open Gym REVCO// SpikeRight](https://reclub.co/m/VBH6A7) — SpikeRight Volleyball Open Gyms
 - **9:45 PM** [MVVC Wednesday Men/Coed Open Gym](https://reclub.co/m/Y4GEUC) — Mountain View Volleyball Club · Per Player $90.00 · Mountain View Volleyball Club
 
 ### Thursday, Dec 31
-- **12:00 PM** [Co-Ed Doubles Volleyball Thursday 12PM](https://www.meetup.com/volleyball-group/events/317954132/) — Sunnyvale / San Jose Volleyball
+- **12:00 PM** [Co-Ed Doubles Volleyball Thursday 12PM](https://www.meetup.com/volleyball-group/events/317968190/) — Sunnyvale / San Jose Volleyball
 - **12:15 PM** [Throwback Thu SC LTVB](https://www.meetup.com/santaclaralunchtimevolleyball/events/317793474/) — Santa Clara  Lunch Time VolleyBall (SC LTVB)
 - **5:00 PM** [Sand Doubles Beach Volleyball Thursdays 5PM-830PM](https://www.meetup.com/volleyball-group/events/316957673/) — Sunnyvale / San Jose Volleyball
 - **5:00 PM** [Thursday Night Volleyball](https://www.meetup.com/folsom-int-volleyball-group/events/317795699/) — Folsom Intermediate Sand Volleyball
@@ -98,15 +76,22 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 - **9:45 PM** [MVVC Thursday Late Night Reversed Coed](https://reclub.co/m/TG8I1G) — Mountain View Volleyball Club · Per Player $90.00 · Mountain View Volleyball Club
 
 ### Friday, Jan 01
+- **12:00 PM** [Doubles Volleyball Friday Potluck Early Bird 🐣](https://www.meetup.com/volleyball-group/events/317968208/) — Sunnyvale / San Jose Volleyball
 - **12:15 PM** [TGI Fri SC LTVB](https://www.meetup.com/santaclaralunchtimevolleyball/events/317803528/) — Santa Clara  Lunch Time VolleyBall (SC LTVB)
 - **12:30 PM** [Lunch Time Volleyball](https://www.meetup.com/sunnyvalelunchtimevolleyball/events/317803502/) — SunnyVale Lunch Time VolleyBall (SV LTVB)
 - **3:30 PM** [Girls' VB (Marina District)](https://reclub.co/m/EM32FG) — George R. Moscone Recreation Center · San Francisco Women's Volleyball
+- **4:00 PM** [2️⃣9️⃣2️⃣nd Doubles Volleyball Potluck 4PM-10PM](https://www.meetup.com/volleyball-group/events/317968269/) — Sunnyvale / San Jose Volleyball
+- **4:00 PM** [Intermediate/Advanced Adults Volleyball](https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317805187/) — Redwood Shores/City Grass Volleyball Meetup Group
 - **5:30 PM** [Drop In: Women's Indoor VB #49802](https://reclub.co/m/8R9U9G) — George R. Moscone Recreation Center · San Francisco Women's Volleyball
-- **6:30 PM** [Drop In: Tween+Women's Indoor VB (12+)](https://reclub.co/m/68HHC9) — San Francisco Women's Volleyball
+- **6:30 PM** [Drop In: Tween+Women's Indoor VB (12+)](https://reclub.co/m/68HHC9) — Upper Noe Recreation Center · San Francisco Women's Volleyball
+- **8:00 PM** [Courtside Manteca Open Volleyball Gym](https://reclub.co/m/674W7O) — San Joaquin County Open Volleyball Gyms
 - **9:30 PM** [SF Dynasty B/BB Coed Open Gym](https://reclub.co/m/DFGKGU) — Elite Sports Centers · Per Player $14.00 · Dynasty Volleyball
+- **9:45 PM** [MVVC Friday Men/Coed Open Gym](https://reclub.co/m/MDOQH2) — Mountain View Volleyball Club · Per Player $90.00 · Mountain View Volleyball Club
 
 ### Saturday, Jan 02
 - **9:00 AM** [Volleyball. Training and Playing](https://reclub.co/m/L0QGJB) — 1001 Great Hwy · Volleyball Training and Playing. San Francisco
+- **10:00 AM** [San Jose/Peninsula Volleyball Meetup Group](https://reclub.co/m/DRB2CF) — Las Palmas Park · Free · Bay Area Grass Meetups
+- **1:00 PM** [Co-Ed Doubles Volleyball Saturday 1PM](https://www.meetup.com/volleyball-group/events/317968358/) — Sunnyvale / San Jose Volleyball
 - **1:00 PM** [Good Vibes](https://reclub.co/m/TC6IR4) — Good Vibes Volleyball
 - **6:00 PM** [Dynasty: Power Reverse Coed Open Gym](https://reclub.co/m/YYUC7Y) — Elite Sports Centers · Per Player $14.00 · Dynasty Volleyball
 
@@ -114,12 +99,13 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 - **10:00 AM** [Sunday Volleyball @ GGP (Intermediate)](https://www.heylo.com/event/4c5cbdd9-9c50-4f88-8c11-67187b7abe25) — SF Pickup Volleyball
 - **10:00 AM** [SFBV Sunday Classes](https://www.heylo.com/event/-P95egwklLxp8QZ-9eBz) — San Francisco Beach Volleyball - SFBV
 - **11:00 AM** [SVVC: Weekly Volleyball Clinic (Beg/Int) : Mountain View](https://reclub.co/m/9T3XBX) — SVVC: Bay Area Volleyball Classes and Clinics
+- **12:00 PM** [Co-Ed Doubles Volleyball Sunday 12PM](https://www.meetup.com/volleyball-group/events/317968369/) — Sunnyvale / San Jose Volleyball
 - **12:00 PM** [Volleyball @ FAIRWOOD PARK](https://www.meetup.com/sunnyvale-volleyball/events/317827054/) — Meetup ICS: Sunnyvale Grass Volleyball
 - **1:00 PM** [Good Vibes](https://reclub.co/m/QR0D4X) — Good Vibes Volleyball
 - **1:30 PM** [Recreational volleyball](https://www.meetup.com/sunnyvale-rec-volleyball-group/events/317828421/) — Meetup ICS: Sunnyvale Rec Volleyball
 - **5:00 PM** [G1 Open Gym 18+](https://reclub.co/m/NFKPGT) — Coastline Christian Schools · Per Player $10.00 · G1 sports - volleyball
-- **6:00 PM** [🏐 SVVC Adult Indoor Volleyball Clinics – All Skill Levels](https://reclub.co/m/KXWVZM) — SVVC: Bay Area Volleyball Classes and Clinics
 - **6:00 PM** [🏐 Sunday Volleyball Open Gym – SVVC (Beginner Friendly)](https://reclub.co/m/44Y71I) — SVVC: Bay Area Volleyball Classes and Clinics
+- **6:00 PM** [🏐 SVVC Adult Indoor Volleyball Clinics – All Skill Levels](https://reclub.co/m/KXWVZM) — SVVC: Bay Area Volleyball Classes and Clinics
 
 ### Monday, Jan 04
 - **8:00 PM** [Outdoor Volleyball @ Willie "Woo Woo" Wong Playground](https://www.heylo.com/event/f40674bb-978f-40b8-b3bb-ffd07edcb1de) — SF Pickup Volleyball
@@ -129,6 +115,12 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 - **6:15 PM** [Xoso *Volleyball* Co-Ed Beginner League - Tuesday Nights](https://www.meetup.com/xoso-rocklin-sport-and-social-leagues/events/317660065/) — Xoso Rocklin Sport and Social Leagues
 - **7:50 PM** [Walnut Creek CO ED Volleyball High Intermediate level](https://www.heylo.com/event/51b8ee09-b527-4092-a381-c8a02730e4f2) — SF Pickup Volleyball
 
+### Wednesday, Jan 06
+- **2:00 PM** [Wednesdays in the Park](https://www.heylo.com/event/141c407a-e327-4224-8529-02130d7f01ad) — SF Pickup Volleyball
+
+### Thursday, Jan 07
+- **8:00 PM** [Outdoor Volleyball @ Willie "Woo Woo" Wong Playground](https://www.heylo.com/event/8a5f908b-fcc7-4a2c-a6e4-5f7c4676f10a) — SF Pickup Volleyball
+
 ### Friday, Jan 08
 - **6:30 PM** [Xoso Rocklin *Volleyball* Women's Intermediate League - Friday Nights](https://www.meetup.com/xoso-rocklin-sport-and-social-leagues/events/317416305/) — Xoso Rocklin Sport and Social Leagues
 - **9:00 PM** [Good Vibes](https://reclub.co/m/FE0SIE) — Good Vibes Volleyball
@@ -137,6 +129,7 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 - **8:30 AM** [SFBV Doubles Tournament: M's & W's | Adv - Int Upper/Lower(Beg)](https://www.heylo.com/event/-P6odP1rYHZpMfch3VvP) — San Francisco Beach Volleyball - SFBV
 
 ### Sunday, Jan 10
+- **10:00 AM** [SFBV Sunday Classes](https://www.heylo.com/event/-P9jOdMk_-D4MStxAtbD) — San Francisco Beach Volleyball - SFBV
 - **12:00 PM** [Volleyball @ FAIRWOOD PARK](https://www.meetup.com/sunnyvale-volleyball/events/317913018/) — Meetup ICS: Sunnyvale Grass Volleyball
 - **1:30 PM** [Recreational volleyball](https://www.meetup.com/sunnyvale-rec-volleyball-group/events/317914089/) — Meetup ICS: Sunnyvale Rec Volleyball
 - **5:00 PM** [G1 Open Gym 18+](https://reclub.co/m/NG09RA) — Coastline Christian Schools · Per Player $10.00 · G1 sports - volleyball
@@ -146,15 +139,16 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 - **7:00 PM** [Xoso *Sacramento* Wednesday Night Women's Intermediate Volleyball League!](https://www.meetup.com/xoso-sacramento-sports/events/317763912/) — Xoso Sport & Social Club: Kickball, Softball + more!
 - **7:00 PM** [Xoso *Sacramento* Wednesday Night Beginner Volleyball League!](https://www.meetup.com/xoso-sacramento-sports/events/317763899/) — Xoso Sport & Social Club: Kickball, Softball + more!
 
+### Friday, Jan 15
+- **9:00 PM** [Good Vibes](https://reclub.co/m/ECMHTM) — Good Vibes Volleyball
+
 ## News & page updates
 
-- [Updated: Redwood City – Drop-in Volleyball, Armory](https://www.redwoodcity.org/Home/Components/Calendar/Event/93437/) — Page watch (Fri Dec 25 2026, 12:17 PM PT)
-- [Open Gym Adult Volleyball 2 times a week FRI & SUN](https://www.meetup.com/adult-volleyball-program/events/317720687/) — Meetup: Adult Volleyball Program (Sacramento) (Sat Dec 05 2026, 09:13 PM PT)
-- [Open Gym Adult Volleyball 2 times a week FRI & SUN](https://www.meetup.com/adult-volleyball-program/events/317721016/) — Meetup: Adult Volleyball Program (Sacramento) (Sat Dec 05 2026, 10:24 PM PT)
-- [Updated: Stanford sand volleyball courts – postdoc pickup](https://surpas.stanford.edu/postdoc-committees/sports/) — Page watch (Fri Dec 25 2026, 12:17 PM PT)
+- [Updated: Santa Cruz Main Beach volleyball courts (pickup)](https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Parks-Beaches-Open-Spaces/City-Beaches) — Page watch (Sat Dec 26 2026, 11:09 AM PT)
+- [Updated: Redwood City – Drop-in Volleyball, Armory](https://www.redwoodcity.org/Home/Components/Calendar/Event/93437/) — Page watch (Sat Dec 26 2026, 11:09 AM PT)
+- [Updated: Stanford sand volleyball courts – postdoc pickup](https://surpas.stanford.edu/postdoc-committees/sports/) — Page watch (Sat Dec 26 2026, 11:09 AM PT)
 - [Recreational volleyball](https://www.meetup.com/sunnyvale-rec-volleyball-group/events/317914089/) — Meetup: Sunnyvale Rec Volleyball (Mon Dec 21 2026, 01:55 PM PT)
 - [Volleyball @ FAIRWOOD PARK](https://www.meetup.com/sunnyvale-volleyball/events/317913018/) — Meetup: Sunnyvale Grass Volleyball (Mon Dec 21 2026, 12:22 PM PT)
-- [NORCAL RUMBLE UNVEIL INAUGURAL UNIFORMS INSPIRED BY NORTHERN CALIFORNIA - Major League Volleyball](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjR4MUJsSkdkS1F2dE8yb19zZktqM2E4NDRZR2lDV0g5dVR4Mk0tZWF1NTE4T21nbTdEeW9uaVEwaGVEQmhRRWJRYkNESGgydGI0RXZsZzVYUThGUVhpTDctaEtaRU5WX3JTR3hidVF1ZGhncHkxNW5nTjZWWi1hR3VpYWVBYno1bDdhUjBMZ0RXUWkxaE95a0k5YlhZTzk0Y3hZ?oc=5) — Google News: San Jose/South Bay volleyball (Fri Dec 18 2026, 11:56 AM PT)
 - [Recreational volleyball](https://www.meetup.com/sunnyvale-rec-volleyball-group/events/lgklcvykccbwb/) — Meetup: Sunnyvale Rec Volleyball (Sun Dec 20 2026, 11:29 AM PT)
 - [Recreational volleyball](https://www.meetup.com/sunnyvale-rec-volleyball-group/events/317828421/) — Meetup: Sunnyvale Rec Volleyball (Mon Dec 14 2026, 02:07 PM PT)
 - [Volleyball @ FAIRWOOD PARK](https://www.meetup.com/sunnyvale-volleyball/events/317827054/) — Meetup: Sunnyvale Grass Volleyball (Mon Dec 14 2026, 12:09 PM PT)
@@ -168,18 +162,18 @@ All items are **leads (DISCOVERED)**. Confirm on the linked organizer page befor
 
 These cities have official pages that often return 403 to cloud servers. The script retries those pages through r.jina.ai and also reads Meetup, Reclub, Heylo and per-city news feeds. Counts are items kept after filtering. All are DISCOVERED leads.
 
-- **Sunnyvale**: 27 upcoming events, 7 news/updates.
-  - Fri Dec 25 2026, 04:00 PM PT [2️⃣9️⃣1️⃣st Doubles Volleyball Potluck 4PM-10PM](https://www.meetup.com/volleyball-group/events/317894745/) — Meetup: Sunnyvale / San Jose Volleyball
-  - Fri Dec 25 2026, 09:30 PM PT [MVVC - Men’s Open Gym info](https://reclub.co/m/UY2ASP) — Bay Area Open Gyms
-  - Fri Dec 25 2026, 09:45 PM PT [MVVC Friday Men/Coed Open Gym](https://reclub.co/m/DPOX1Q) — Mountain View Volleyball Club
-- **Mountain View**: 13 upcoming events, 0 news/updates.
-  - Fri Dec 25 2026, 09:30 PM PT [MVVC - Men’s Open Gym info](https://reclub.co/m/UY2ASP) — Bay Area Open Gyms
-  - Fri Dec 25 2026, 09:45 PM PT [MVVC Friday Men/Coed Open Gym](https://reclub.co/m/DPOX1Q) — Mountain View Volleyball Club
+- **Sunnyvale**: 31 upcoming events, 7 news/updates.
+  - Sat Dec 26 2026, 10:00 AM PT [San Jose/Peninsula Volleyball Meetup Group](https://reclub.co/m/QT4SQ7) — Bay Area Grass Meetups
+  - Sat Dec 26 2026, 01:00 PM PT [Co-Ed Doubles Volleyball Saturday 1PM](https://www.meetup.com/volleyball-group/events/317862946/) — Meetup: Sunnyvale / San Jose Volleyball
   - Sat Dec 26 2026, 09:45 PM PT [MVVC Saturday Men’s / Coed](https://reclub.co/m/GOXDS9) — Mountain View Volleyball Club
+- **Mountain View**: 12 upcoming events, 0 news/updates.
+  - Sat Dec 26 2026, 09:45 PM PT [MVVC Saturday Men’s / Coed](https://reclub.co/m/GOXDS9) — Mountain View Volleyball Club
+  - Sat Dec 26 2026, 09:45 PM PT [MVVC Saturday Reversed Coed](https://reclub.co/m/B6LWG5) — Mountain View Volleyball Club
+  - Sat Dec 26 2026, 10:00 PM PT [PASSING / DIGGING - Volleyball Clinic - Beginner / Intermediate](https://reclub.co/m/5RAZR8) — Mountain View Volleyball Club
 - **Menlo Park**: 0 upcoming events, 0 news/updates.
   - No kept items this run. See blocked_cities.md for fallbacks still in place.
 - **Redwood City**: 1 upcoming events, 1 news/updates.
-  - Fri Dec 25 2026, 04:00 PM PT [Intermediate/Advanced Adults Volleyball](https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317200887/) — Meetup: Redwood Shores/City Grass Volleyball Meetup Group
+  - Fri Jan 01 2027, 04:00 PM PT [Intermediate/Advanced Adults Volleyball](https://www.meetup.com/redwood-shores-city-grass-volleyball-meetup-group/events/317805187/) — Meetup: Redwood Shores/City Grass Volleyball Meetup Group
 - **Walnut Creek**: 2 upcoming events, 0 news/updates.
   - Tue Dec 29 2026, 07:50 PM PT [Walnut Creek CO ED Volleyball High Intermediate level](https://www.heylo.com/event/b12bd894-86c7-45c9-a4c2-22c11cbbf226) — SF Pickup Volleyball
   - Tue Jan 05 2027, 07:50 PM PT [Walnut Creek CO ED Volleyball High Intermediate level](https://www.heylo.com/event/51b8ee09-b527-4092-a381-c8a02730e4f2) — SF Pickup Volleyball
@@ -188,95 +182,94 @@ These cities have official pages that often return 403 to cloud servers. The scr
   - Thu Dec 31 2026, 05:00 PM PT [Thursday Night Volleyball](https://www.meetup.com/folsom-int-volleyball-group/events/317795699/) — Meetup: Folsom Intermediate Sand Volleyball
 - **Emeryville**: 0 upcoming events, 0 news/updates.
   - No kept items this run. See blocked_cities.md for fallbacks still in place.
-- **Santa Cruz**: 0 upcoming events, 0 news/updates.
-  - No kept items this run. See blocked_cities.md for fallbacks still in place.
+- **Santa Cruz**: 0 upcoming events, 1 news/updates.
 - **Napa**: 0 upcoming events, 0 news/updates.
   - No kept items this run. See blocked_cities.md for fallbacks still in place.
 
 ## Source health
 
-- OK Google News: grass volleyball California (30 items)
 - OK Google News: NCVA (18 items)
-- OK Google News: volleyball open gym California (12 items)
-- OK Google News: San Francisco volleyball (62 items)
-- OK Google News: Santa Cruz beach volleyball (56 items)
-- OK Google News: San Jose/South Bay volleyball (56 items)
-- OK Google News: Sacramento volleyball (65 items)
+- OK Google News: volleyball open gym California (13 items)
+- OK Google News: grass volleyball California (30 items)
+- OK Google News: Sacramento volleyball (66 items)
+- OK Google News: Santa Cruz beach volleyball (53 items)
+- OK Google News: San Jose/South Bay volleyball (53 items)
+- OK Google News: San Francisco volleyball (52 items)
 - OK Google News: Oakland/East Bay volleyball (65 items)
-- OK Google News: Bay Area pro volleyball (LOVB/AU/PVF/AVP) (72 items)
+- OK Google News: Bay Area pro volleyball (LOVB/AU/PVF/AVP) (73 items)
+- OK Meetup: San Jose Pickup Volleyball (0 items)
+- OK Google News: Bay Area adult volleyball (74 items)
 - OK Meetup ICS: San Jose Pickup Volleyball (0 items)
-- OK Meetup: Oakland Intermediate Outdoor Volleyball (0 items)
 - OK Meetup: Livermore Pickup Beach Volleyball (0 items)
 - OK Meetup ICS: MP Volleyball (0 items)
-- OK Meetup ICS: Livermore Pickup Beach Volleyball (0 items)
-- OK Google News: Bay Area adult volleyball (73 items)
-- OK Meetup: MP Volleyball (0 items)
-- OK Meetup: Adult Volleyball Program (Sacramento) (3 items)
+- OK Meetup: Oakland Intermediate Outdoor Volleyball (0 items)
 - OK Google News: Cal/Stanford volleyball (49 items)
-- OK Meetup ICS: Adult Volleyball Program (Sacramento) (3 items)
-- OK Meetup: San Jose Pickup Volleyball (0 items)
+- OK Meetup: Adult Volleyball Program (Sacramento) (0 items)
+- OK Meetup: MP Volleyball (0 items)
+- OK Meetup ICS: Adult Volleyball Program (Sacramento) (0 items)
+- OK Meetup ICS: Livermore Pickup Beach Volleyball (0 items)
 - OK USA Volleyball news (0 items)
 - OK Volleyball Magazine (10 items)
-- FAIL NCVA — HTTPError: HTTP Error 404: Not Found
 - OK San Mateo news flash (8 items)
 - OK Bay Area Volleyball (WP) (0 items)
-- OK Campbell news flash (3 items)
-- OK Napa news flash (12 items)
+- OK Campbell news flash (2 items)
 - OK Milpitas news flash (5 items)
+- OK Napa news flash (12 items)
+- FAIL NCVA — HTTPError: HTTP Error 404: Not Found
 - OK Milpitas calendar (0 items)
-- OK SF Rec & Park calendar (3 items)
-- OK Hayward Rec (HARD) calendar (1 items)
 - OK Hayward Rec (HARD) news flash (4 items)
+- OK Hayward Rec (HARD) calendar (1 items)
+- OK Google News: Sunnyvale adult/open-gym volleyball (15 items)
+- OK Campbell calendar (2 items)
 - OK Cosumnes CSD news (2 items)
-- OK Campbell calendar (1 items)
 - OK El Cerrito news (0 items)
-- OK Google News: Sunnyvale adult/open-gym volleyball (16 items)
-- OK SF Rec & Park news (CivicPlus) (46 items)
-- OK Google News: Mountain View adult/open-gym volleyball (52 items)
-- OK Redwood City calendar (34 items)
 - OK Google News: Menlo Park adult/open-gym volleyball (20 items)
-- OK Google News: Redwood City adult/open-gym volleyball (27 items)
-- OK Google News: Walnut Creek adult/open-gym volleyball (33 items)
-- OK Google News: Napa adult/open-gym volleyball (4 items)
-- OK Meetup: Sunnyvale Grass Volleyball (10 items)
+- OK Off the Block (10 items)
+- OK SF Rec & Park calendar (5 items)
+- OK Google News: Redwood City adult/open-gym volleyball (30 items)
+- OK Google News: Mountain View adult/open-gym volleyball (51 items)
+- OK SF Rec & Park news (CivicPlus) (46 items)
 - OK Google News: Emeryville adult/open-gym volleyball (1 items)
-- OK Google News: Folsom adult/open-gym volleyball (29 items)
-- OK The Almanac (Menlo Park / RWC) (10 items)
 - OK Mountain View Voice (10 items)
+- OK Google News: Napa adult/open-gym volleyball (4 items)
+- OK Google News: Folsom adult/open-gym volleyball (30 items)
 - OK Palo Alto Online (10 items)
-- OK Heylo: SF Pickup Volleyball (10 items)
-- OK Heylo: San Francisco Beach Volleyball - SFBV (3 items)
-- OK Meetup ICS: Sunnyvale Rec Volleyball (10 items)
+- OK Google News: Walnut Creek adult/open-gym volleyball (35 items)
+- OK Meetup: Sunnyvale Grass Volleyball (10 items)
+- OK InMenlo (10 items)
+- OK The Almanac (Menlo Park / RWC) (10 items)
 - OK Meetup ICS: Sunnyvale Grass Volleyball (10 items)
 - OK Meetup: Sunnyvale Rec Volleyball (10 items)
-- OK Off the Block (10 items)
-- OK InMenlo (10 items)
+- OK Redwood City calendar (34 items)
+- OK Meetup ICS: Sunnyvale Rec Volleyball (10 items)
+- OK Heylo: SF Pickup Volleyball (9 items)
+- OK Heylo: San Francisco Beach Volleyball - SFBV (3 items)
 - OK The E'ville Eye (Emeryville) (9 items)
 - OK Meetup search: san-francisco/volleyball/ (15 items)
-- OK Meetup search: oakland/beach-volleyball/ (20 items)
 - OK Meetup search: oakland/volleyball/ (15 items)
-- OK Meetup search: sacramento/volleyball/ (19 items)
 - OK Meetup search: walnut-creek/volleyball/ (12 items)
 - OK Meetup search: walnut-creek/beach-volleyball/ (12 items)
 - OK Meetup search: san-jose/volleyball/ (19 items)
+- OK Meetup search: oakland/beach-volleyball/ (20 items)
+- OK Meetup search: palo-alto/volleyball/ (19 items)
+- OK Meetup search: mountain-view/volleyball/ (20 items)
 - OK Meetup search: san-francisco/beach-volleyball/ (20 items)
 - OK Meetup search: emeryville/volleyball/ (14 items)
-- OK Meetup search: menlo-park (20 items)
-- OK Meetup search: sacramento/beach-volleyball/ (18 items)
-- OK Meetup search: palo-alto/volleyball/ (20 items)
+- OK Meetup search: sacramento/volleyball/ (19 items)
 - OK Meetup search: sunnyvale/volleyball/ (20 items)
-- OK Meetup search: mountain-view/volleyball/ (20 items)
+- OK Meetup search: sacramento/beach-volleyball/ (18 items)
 - OK Meetup search: redwood-city (20 items)
+- OK Meetup search: menlo-park (20 items)
 - OK Meetup search: napa (12 items)
 - OK Meetup search: folsom (21 items)
 - OK Meetup search: santa-cruz (12 items)
-- OK Reclub: 209/925 Volleyball Club (0 items)
-- OK Reclub: Aces & Kings (0 items)
-- OK Reclub: Alviso in Action volleyball (0 items)
 - OK Reclub: 510vb (0 items)
+- OK Reclub: 209/925 Volleyball Club (0 items)
+- OK Reclub: Alviso in Action volleyball (0 items)
+- OK Reclub: Aces & Kings (0 items)
 - OK Reclub: Barbz Open Gym (1 items)
-- OK Reclub: Bay Area Grass Meetups (1 items)
 - OK Reclub: ~BB+ Volleyball Doubles (0 items)
+- OK Reclub: Bay Area Grass Meetups (2 items)
 - OK Reclub: East Bay Volleyball (0 items)
 - OK Reclub: Fremont Volleyball Open Gym (0 items)
 - OK Reclub: BSH East Bay Volleyball 🏐 (5 items)
@@ -284,81 +277,81 @@ These cities have official pages that often return 403 to cloud servers. The scr
 - OK Reclub: Good Vibes Volleyball (6 items)
 - OK Reclub: Hayward Area Recreation Division Volleyball (0 items)
 - OK Reclub: HH Volleyball (0 items)
-- OK Reclub: G1 sports - volleyball (4 items)
 - OK Reclub: High Tide Adult Volleyball Drop In (0 items)
+- OK Reclub: G1 sports - volleyball (4 items)
 - OK Reclub: Live oak volleyball (0 items)
 - OK Reclub: Alameda beach & Marina Park Volleyball (0 items)
-- OK Reclub: Pleasant Hill Grass Volleyball, Sun 2:00 (1 items)
 - OK Reclub: Matcha (0 items)
+- OK Reclub: Pleasant Hill Grass Volleyball, Sun 2:00 (1 items)
 - OK Reclub: Monterey Volleyball (0 items)
 - OK Reclub: Oakland/Berkeley outdoor pick up game! (W Meri) (0 items)
 - OK Reclub: Pacifica Ignite Volleyball Club (0 items)
-- OK Reclub: Bay Area Open Gyms (12 items)
+- OK Reclub: Rancho Cordova OVB (0 items)
 - OK Reclub: Volleyball Training and Playing. San Francisco (2 items)
-- OK Reclub: Rancho Cordova OVB (1 items)
+- OK Reclub: Bay Area Open Gyms (12 items)
 - OK Reclub: Red Rock Alameda Open Gyms (0 items)
 - OK Reclub: Sac Attack Volleyball (0 items)
+- OK Reclub: San Francisco Women's Volleyball (4 items)
 - OK Reclub: Mountain View Volleyball Club (10 items)
-- OK Reclub: San Francisco Women's Volleyball (7 items)
-- OK Reclub: Dynasty Volleyball (5 items)
-- OK Reclub: San Joaquin County Open Volleyball Gyms (10 items)
 - OK Reclub: SkillSet 🏐 Bay Area (0 items)
-- OK Reclub: SkillSet 🏐 Sacramento (5 items)
 - OK Reclub: Hayward - SMASH Bay Athletics (0 items)
+- OK Reclub: Dynasty Volleyball (5 items)
+- OK Reclub: SkillSet 🏐 Sacramento (5 items)
 - OK Reclub: SpikeRight Volleyball Open Gyms (1 items)
-- OK Reclub: SVVC: Bay Area Volleyball Classes and Clinics (8 items)
-- OK Reclub: TheBlock (2 items)
+- OK Reclub: San Joaquin County Open Volleyball Gyms (10 items)
+- OK Reclub: SVVC: Bay Area Volleyball Classes and Clinics (4 items)
 - OK Reclub: The Golden State Volleyball Club (0 items)
-- OK Reclub: Tri-City Volleyball (0 items)
+- OK Reclub: TheBlock (2 items)
 - OK Reclub: Tyrants Volleyball Club (0 items)
+- OK Reclub: Tri-City Volleyball (0 items)
 - OK Reclub: VWPG Women's 🏐✨ (0 items)
 - OK Watch: SF Rec & Park – Drop-in Volleyball, Betty Ann Ong  (0 items)
 - OK Watch: Berkeley – Adult Volleyball, James Kenney Communit (0 items)
 - OK Watch: Crown Memorial State Beach volleyball courts (info (0 items)
-- OK Watch: SF Rec & Park – Fall 2026 adult drop-in volleyball (0 items)
-- OK Watch: SF Rec & Park – Drop-in Volleyball (Advanced), Eur (0 items)
-- OK Watch: SF Rec & Park Adult Sports Leagues (incl. Advanced (0 items)
-- OK Watch: SF Rec & Park – Drop-in Adult Volleyball (Advanced (0 items)
 - OK Watch: Milpitas Sports Center – Adult Drop-in Volleyball (0 items)
 - OK Watch: UC Berkeley RecWell – Volleyball open rec (RSF) (0 items)
-- OK Watch: Emeryville – Open Gym Volleyball, Emeryville Cente (0 items)
+- OK Watch: SF Rec & Park Adult Sports Leagues (incl. Advanced (0 items)
+- OK Watch: SF Rec & Park – Drop-in Adult Volleyball (Advanced (0 items)
+- OK Watch: SF Rec & Park – Drop-in Volleyball (Advanced), Eur (0 items)
+- OK Watch: SF Rec & Park – Fall 2026 adult drop-in volleyball (0 items)
 - OK Watch: Campbell – Adult Open Gym Volleyball, Campbell Com (0 items)
 - OK Watch: Daly City – Open Gym (Drop-in) Volleyball, Westlak (0 items)
-- OK Watch: Mountain View – Adult Drop-in Volleyball, Sports P (0 items)
-- OK Watch: Redwood City – Drop-in Volleyball, Armory (1 items)
-- OK Watch: Pleasanton – Open Gym Volleyball, Pleasanton Middl (0 items)
 - OK Watch: San Mateo – Adult Drop-in Volleyball, MLK Communit (0 items)
+- OK Watch: Pleasanton – Open Gym Volleyball, Pleasanton Middl (0 items)
 - OK Watch: Concord – Adult Volleyball (league play) (0 items)
-- OK Watch: Davis – Open Gym Volleyball, Davis Senior High Sch (0 items)
-- OK Watch: Benicia – Adult Open Gym Volleyball, City Gym (0 items)
+- OK Watch: Sunnyvale – Drop-in Gym Volleyball, Sunnyvale Indo (0 items)
 - OK Watch: Napa – Adult Drop-in Volleyball, Harvest Recreatio (0 items)
+- OK Watch: Benicia – Adult Open Gym Volleyball, City Gym (0 items)
+- OK Watch: Davis – Open Gym Volleyball, Davis Senior High Sch (0 items)
 - OK Watch: Roseville – Drop-in Volleyball, Mahany Fitness Cen (0 items)
-- OK Watch: Walnut Creek – Drop-in Volleyball, Tice Valley Gym (0 items)
 - OK Watch: Cosumnes CSD – Drop-in Volleyball, Wackford Comple (0 items)
 - OK Watch: San Jose – Drop-in Volleyball, Camden Community Ce (0 items)
-- OK Watch: Sunnyvale – Drop-in Gym Volleyball, Sunnyvale Indo (0 items)
+- OK Watch: Mountain View – Adult Drop-in Volleyball, Sports P (0 items)
+- OK Watch: Emeryville – Open Gym Volleyball, Emeryville Cente (0 items)
 - OK Watch: Active Sports Club Oakland – volleyball open gym (0 items)
+- OK Watch: Walnut Creek – Drop-in Volleyball, Tice Valley Gym (0 items)
 - OK Watch: SportsHouse Redwood City – Adult Volleyball drop-i (0 items)
 - OK Watch: IVL Open Gym – Wilcox High School (adult only) (0 items)
 - OK Watch: YMCA of Silicon Valley – court sports (volleyball) (0 items)
-- OK Watch: Volo Sports SF – volleyball leagues, drop-ins & pi (0 items)
-- OK Watch: Stanford sand volleyball courts – postdoc pickup (1 items)
+- OK Watch: Redwood City – Drop-in Volleyball, Armory (1 items)
+- OK Watch: ZogSports SF & East Bay – adult volleyball (0 items)
 - OK Watch: Stonewall Sports SF – indoor volleyball (LGBTQ+) (0 items)
 - OK Watch: Basketball Nation – Adult Volleyball Open Gym (Dre (0 items)
-- OK Watch: OutLoud Sports SF – volleyball (queer+) (0 items)
 - OK Watch: Play in the Bay / SF Spikers (0 items)
-- OK Watch: VolleyNation (grass tournaments) (0 items)
-- OK Watch: ZogSports SF & East Bay – adult volleyball (0 items)
+- OK Watch: OutLoud Sports SF – volleyball (queer+) (0 items)
 - OK Watch: The League Sports (TLS) (0 items)
-- OK Watch: Menlo Park – Adult Drop-in Volleyball, Arrillaga F (0 items)
+- OK Watch: VolleyNation (grass tournaments) (0 items)
+- OK Watch: Volo Sports SF – volleyball leagues, drop-ins & pi (0 items)
+- OK Watch: Folsom – Adult Drop-in Volleyball, Folsom Middle S (0 items)
 - OK Watch: CBVA – California Beach Volleyball Association (No (0 items)
 - OK Watch: GoodRec – open play volleyball (Bay Area) (0 items)
 - OK Watch: VBmatch.com – coed & reverse-coed leagues, grass t (0 items)
-- OK Watch: All Out Sports League – adult volleyball (0 items)
 - OK Watch: Xoso Sport & Social – volleyball (Sacramento & Roc (0 items)
-- OK Watch: NCVA – Adult league/tournaments (0 items)
+- OK Watch: All Out Sports League – adult volleyball (0 items)
 - OK Watch: Menlo Park – PerfectMind drop-in volleyball bookin (0 items)
-- OK Watch: Folsom – Adult Drop-in Volleyball, Folsom Middle S (0 items)
-- OK Watch: Santa Cruz Main Beach volleyball courts (pickup) (0 items)
-- OK Watch: Redwood City – Open Gym (Armory & Red Morton) (0 items)
+- OK Watch: NCVA – Adult league/tournaments (0 items)
+- OK Watch: Santa Cruz Main Beach volleyball courts (pickup) (1 items)
 - FAIL Watch: Alameda Rec & Parks – Adult Open Gym (volleyball), — HTTPError: HTTP Error 422: Unprocessable Entity
+- OK Watch: Redwood City – Open Gym (Armory & Red Morton) (0 items)
+- OK Watch: Menlo Park – Adult Drop-in Volleyball, Arrillaga F (0 items)
+- OK Watch: Stanford sand volleyball courts – postdoc pickup (1 items)
